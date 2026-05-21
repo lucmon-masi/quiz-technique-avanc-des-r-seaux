@@ -1,0 +1,612 @@
+[
+  {
+    "question": "Quel est l’objectif principal du protocole STP ?",
+    "choices": [
+      "Éliminer les boucles de couche 2 dans les réseaux commutés",
+      "Accélérer le routage de couche 3",
+      "Chiffrer les trames Ethernet",
+      "Remplacer les VLAN dans le réseau"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que permet la redondance dans un réseau de couche 2 bien conçu ?",
+    "choices": [
+      "Disposer de switches, de liens et de chemins multiples en cas de panne",
+      "Supprimer tous les liens inutilisés",
+      "Éviter complètement l’usage de commutateurs",
+      "Remplacer le STP par des routeurs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel risque apparaît lorsqu’on ajoute de la redondance sans mécanisme de contrôle ?",
+    "choices": [
+      "Des boucles de couche 2",
+      "Une perte totale de redondance",
+      "Une saturation de la couche 3 uniquement",
+      "Un blocage des routeurs BGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles conséquences peut avoir une boucle de couche 2 selon le document ?",
+    "choices": [
+      "Saturation des liaisons et forte utilisation CPU sur switches et terminaux",
+      "Un simple ralentissement réseau sans gravité",
+      "Une baisse de la puissance électrique",
+      "Un redémarrage automatique de tous les switches"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel mécanisme des protocoles IPv4/IPv6 permet d’éviter les boucles infinies ?",
+    "choices": [
+      "Le champ TTL dans l’en-tête",
+      "L’adresse MAC source",
+      "Le numéro de port TCP",
+      "Le champ DSCP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi un mécanisme comme le TTL n’existe-t-il pas en Ethernet de couche 2 ?",
+    "choices": [
+      "Le standard Ethernet ne prévoit pas de champ pour identifier/éliminer les trames en boucle",
+      "Les switches n’ont pas de mémoire",
+      "Les trames Ethernet sont toujours chiffrées",
+      "Les trames Ethernet sont supprimées au bout de 3 sauts"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que résout STP par rapport à ce manque de mécanisme en couche 2 ?",
+    "choices": [
+      "Il a été développé pour éliminer les boucles de couche 2",
+      "Il remplace le TTL sur chaque trame",
+      "Il désactive la redondance physique",
+      "Il empêche l’utilisation des VLAN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Sur les commutateurs Cisco, quel est l’état par défaut de Spanning Tree ?",
+    "choices": [
+      "Activé par défaut",
+      "Désactivé par défaut",
+      "Uniquement actif sur les ports trunk",
+      "Uniquement actif sur les ports d’accès"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel autre phénomène est associé aux boucles de couche 2 dans le document ?",
+    "choices": [
+      "Le Broadcast Storm",
+      "Le Black Hole Routing",
+      "Le Split Horizon",
+      "Le Route Flapping"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le principe général de STP sur la topologie de couche 2 ?",
+    "choices": [
+      "Permettre la redondance tout en créant une topologie sans boucle",
+      "Supprimer tous les liens redondants",
+      "Remplacer tous les switches par des routeurs",
+      "Interdire les VLAN multiples"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la première étape de l’algorithme Spanning Tree ?",
+    "choices": [
+      "Élire un Root Bridge unique",
+      "Élire les root ports",
+      "Élire les designated ports",
+      "Bloquer les ports alternatifs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment chaque switch se comporte-t-il au départ dans l’algorithme STP ?",
+    "choices": [
+      "Il se déclare lui-même comme Root Bridge",
+      "Il désactive tous ses ports",
+      "Il désactive STP automatiquement",
+      "Il choisit au hasard un root port"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le rôle d’un Root Bridge dans STP ?",
+    "choices": [
+      "Servir de point de référence pour le calcul de tous les chemins",
+      "Remplacer tous les autres switches",
+      "Servir de routeur par défaut pour la couche 3",
+      "Assurer la traduction d’adresse NAT"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment STP garantit-il un seul chemin logique entre toutes les destinations ?",
+    "choices": [
+      "En bloquant les chemins redondants susceptibles de provoquer une boucle",
+      "En désactivant tous les ports trunk",
+      "En limitant le nombre de VLAN à 1",
+      "En supprimant les adresses MAC en double"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il pour les chemins physiques redondants dans STP ?",
+    "choices": [
+      "Ils sont préservés mais désactivés (bloqués) jusqu’à besoin",
+      "Ils sont physiquement coupés",
+      "Ils sont convertis en liens de couche 3",
+      "Ils sont utilisés tous simultanément"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quand l’algorithme STP recalcule-t-il les chemins ?",
+    "choices": [
+      "Lorsqu’un switch ou un lien tombe en panne ou est ajouté",
+      "Uniquement au démarrage du réseau",
+      "Uniquement toutes les 24 heures",
+      "Uniquement quand un routeur OSPF change d’état"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de message STP utilise-t-il pour l’échange d’informations ?",
+    "choices": [
+      "Les BPDU (Bridge Protocol Data Units)",
+      "Les messages ARP",
+      "Les paquets ICMP",
+      "Les trames CDP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles sont les quatre grandes étapes de création d’une topologie sans boucle en STP ?",
+    "choices": [
+      "Élection du root bridge, des root ports, des designated ports, puis des alternate ports",
+      "Découverte CDP, création de VLAN, activation de trunks, configuration OSPF",
+      "Création de VLAN, configuration des ACL, activation du DHCP, configuration de NAT",
+      "Configuration IP, mise en place du routage, activation du QoS, configuration du firewall"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la valeur par défaut de la Bridge Priority dans STP ?",
+    "choices": [
+      "32768",
+      "0",
+      "4096",
+      "61440"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Entre quelles valeurs se situe la Bridge Priority, et avec quel pas ?",
+    "choices": [
+      "De 0 à 61440 par incréments de 4096",
+      "De 1 à 65535 par incréments de 1",
+      "De 0 à 255 par incréments de 16",
+      "De 1024 à 65535 par incréments de 1024"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert l’Extended System ID dans le BID ?",
+    "choices": [
+      "À identifier le VLAN de la BPDU",
+      "À stocker l’adresse IP du switch",
+      "À définir la classe de service QoS",
+      "À indiquer la version de STP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que permet l’Extended System ID concernant les root bridges ?",
+    "choices": [
+      "Avoir des root bridges différents pour des VLAN différents",
+      "Limiter le nombre de VLAN à un seul root global",
+      "Partager le même root pour tous les VLAN obligatoirement",
+      "Désactiver STP sur certains VLAN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel critère ultime départage deux switches avec la même priorité et le même Extended System ID ?",
+    "choices": [
+      "L’adresse MAC la plus faible",
+      "L’adresse IP la plus basse",
+      "Le nombre de ports physiques",
+      "La vitesse la plus élevée"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment sont appelés la combinaison Bridge Priority + Extended System ID + MAC address ?",
+    "choices": [
+      "Le BID (Bridge ID)",
+      "Le RID (Root ID)",
+      "Le SID (Switch ID)",
+      "Le VID (VLAN ID)"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quelle fréquence un switch envoie-t-il des BPDU après son amorçage selon le document ?",
+    "choices": [
+      "Toutes les deux secondes",
+      "Toutes les 10 secondes",
+      "Toutes les 30 secondes",
+      "Une fois par minute"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel switch devient finalement Root Bridge ?",
+    "choices": [
+      "Celui qui a le BID le plus bas",
+      "Celui qui a le plus de ports",
+      "Celui qui a l’IP la plus élevée",
+      "Celui qui a le plus de VLAN configurés"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple du document, pourquoi la priorité indiquée est-elle 32769 ?",
+    "choices": [
+      "Parce que c’est 32768 + 1 pour l’Extended System ID du VLAN 1",
+      "Parce que STP ajoute toujours +2",
+      "Parce qu’il s’agit d’une valeur réservée",
+      "Parce que c’est la priorité par défaut Cisco"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce que le Root Path Cost dans STP ?",
+    "choices": [
+      "La somme des coûts de port entre un switch et le root bridge",
+      "Le nombre de MAC apprises par le switch",
+      "Le délai de convergence OSPF",
+      "La somme des adresses IP de tous les routeurs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que contient le champ 'root path cost' dans un BPDU selon le document ?",
+    "choices": [
+      "Le coût du chemin entre le switch expéditeur et le root bridge",
+      "Le nombre de ports actifs sur le switch",
+      "Le TTL de la trame IP",
+      "La taille du buffer du commutateur"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment un switch met-il à jour son internal root path cost lorsqu’il reçoit un BPDU ?",
+    "choices": [
+      "En ajoutant le coût de son port d’entrée au coût indiqué dans le BPDU",
+      "En réinitialisant le coût à zéro",
+      "En divisant le coût par deux",
+      "En additionnant tous les MAC du segment"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "De quoi dépendent les coûts de port dans STP ?",
+    "choices": [
+      "De la vitesse de fonctionnement du port",
+      "Du nombre de VLAN configurés",
+      "De l’adresse IP du port",
+      "Du type de câble utilisé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le rôle d’un Root Port dans STP ?",
+    "choices": [
+      "C’est le port le plus proche du root bridge en termes de coût",
+      "C’est le port connecté à l’hôte",
+      "C’est le port le plus rapide du switch",
+      "C’est le port avec le plus de VLAN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Combien de Root Ports un switch non-root peut-il avoir ?",
+    "choices": [
+      "Un seul",
+      "Deux maximum",
+      "Autant que de VLAN",
+      "Un par port physique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que deviennent les chemins avec le coût le plus bas vers le Root Bridge ?",
+    "choices": [
+      "Les chemins préférés",
+      "Les chemins bloqués",
+      "Les chemins désactivés définitivement",
+      "Les chemins de secours uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le rôle d’un Designated Port ?",
+    "choices": [
+      "Port désigné sur un segment pour avoir le meilleur chemin vers le root bridge",
+      "Port utilisé uniquement pour le trafic de management",
+      "Port réservé aux VLAN natifs",
+      "Port reliant forcément un hôte"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Combien de Designated Ports y a-t-il par segment entre deux switches ?",
+    "choices": [
+      "Un seul",
+      "Un par switch",
+      "Un par VLAN",
+      "Autant que de ports actifs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels ports du Root Bridge sont des Designated Ports ?",
+    "choices": [
+      "Tous les ports du Root Bridge",
+      "Uniquement les ports trunk",
+      "Uniquement les ports access",
+      "Aucun, ils sont tous Root Ports"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de ports sont les ports des switches reliés à des hôtes finaux ?",
+    "choices": [
+      "Des Designated Ports",
+      "Des Root Ports",
+      "Des Alternate Ports",
+      "Des Disabled Ports"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quand un port devient-il Designated lorsqu’il n’y a pas de Root Port sur un segment ?",
+    "choices": [
+      "Quand son switch a le chemin le moins coûteux vers le Root Bridge",
+      "Quand sa vitesse est la plus élevée",
+      "Quand son adresse MAC est la plus haute",
+      "Quand il est configuré en mode trunk"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce qu’un Alternate (Blocked) Port ?",
+    "choices": [
+      "Un port qui n’est ni Root Port ni Designated Port et qui est mis en état de blocage",
+      "Un port qui remplace Root Bridge",
+      "Un port réservé au trafic de gestion uniquement",
+      "Un port configuré uniquement en half-duplex"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi les Alternate Ports sont-ils bloqués ?",
+    "choices": [
+      "Pour éviter les boucles",
+      "Pour économiser de la bande passante",
+      "Parce qu’ils sont en panne",
+      "Parce qu’ils sont reliés à des routeurs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels critères départagent plusieurs chemins de même coût vers le Root Bridge ?",
+    "choices": [
+      "BID le plus faible, puis priorité de port la plus faible, puis ID de port le plus faible",
+      "Adresse IP la plus basse, puis VLAN ID le plus faible",
+      "Nombre de VLAN, puis nombre de MAC apprises",
+      "Débit le plus élevé, puis type de câble"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans le cas de chemins de même coût, quel critère est examiné en premier ?",
+    "choices": [
+      "Le BID de l’autre switch",
+      "L’adresse IP du port",
+      "Le nombre de VLAN configurés",
+      "La taille du buffer"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Si le BID est identique pour départager deux chemins, quel critère suivant est utilisé ?",
+    "choices": [
+      "La priorité de port la plus faible",
+      "Le VLAN ID",
+      "La MAC la plus élevée",
+      "La longueur de câble la plus courte"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "En dernier recours, quel critère départage deux ports en STP ?",
+    "choices": [
+      "L’ID de port de l’expéditeur le plus faible",
+      "L’adresse IP la plus élevée",
+      "Le nombre de trames envoyées",
+      "La charge CPU du switch"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Combien d’états de ports STP sont mentionnés dans le document ?",
+    "choices": [
+      "Cinq",
+      "Deux",
+      "Trois",
+      "Quatre"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Parmi ces états, lequel n’est PAS listé dans les états de ports STP classiques ?",
+    "choices": [
+      "Learning State",
+      "Blocking State",
+      "Forwarding State",
+      "Trunking State"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi STP utilise-t-il plusieurs états de port ?",
+    "choices": [
+      "Pour éviter des boucles, même de courte durée, lors des transitions",
+      "Pour gérer les VLAN dynamiques",
+      "Pour remplacer le routage dynamique",
+      "Pour chiffrer les trames"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie PVST dans le contexte de STP ?",
+    "choices": [
+      "Per-VLAN Spanning Tree",
+      "Per-Value Switch Tree",
+      "Port-VLAN Shared Tree",
+      "Priority VLAN Spanning Table"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le principe de PVST ?",
+    "choices": [
+      "Une instance STP distincte par VLAN",
+      "Une instance unique STP pour tous les VLAN",
+      "Désactivation de STP sur tous les VLAN",
+      "Utilisation de RSTP uniquement pour VLAN 1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Combien d’instances STP y a-t-il si tous les ports sont dans VLAN 1 uniquement ?",
+    "choices": [
+      "Une seule instance",
+      "Une par port",
+      "Une par switch",
+      "Une par trame"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que remplace RSTP selon le document ?",
+    "choices": [
+      "Le STP d’origine (802.1D)",
+      "Le protocole OSPF",
+      "Le protocole RIP",
+      "Le protocole HSRP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel standard IEEE correspond à RSTP ?",
+    "choices": [
+      "802.1w",
+      "802.1D",
+      "802.1Q",
+      "802.3af"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel algorithme RSTP utilise-t-il pour déterminer les rôles de ports ?",
+    "choices": [
+      "Le même algorithme Spanning Tree que STP",
+      "Un algorithme complètement différent basé sur OSPF",
+      "Un simple algorithme de routage statique",
+      "Un algorithme basé sur l’adresse IP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le principal avantage de RSTP par rapport à STP classique ?",
+    "choices": [
+      "Un temps de convergence beaucoup plus rapide",
+      "Un nombre illimité de VLAN",
+      "Une suppression totale des BPDUs",
+      "Une désactivation automatique des liens redondants"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quel ordre de grandeur peut descendre le temps de convergence RSTP selon le document ?",
+    "choices": [
+      "Quelques centaines de millisecondes",
+      "Plusieurs dizaines de secondes",
+      "Plusieurs minutes",
+      "Plusieurs heures"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que peut faire un port alternatif en RSTP lorsqu’un lien primaire tombe ?",
+    "choices": [
+      "Passer immédiatement à l’état de transmission",
+      "Attendre 30 secondes avant de transmettre",
+      "Rester bloqué définitivement",
+      "Redémarrer le switch"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment s’appelle l’implémentation Cisco de RSTP par VLAN ?",
+    "choices": [
+      "Rapid PVST+",
+      "MSTP",
+      "RSTP++",
+      "Fast-STP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Combien d’états de ports RSTP utilise-t-il selon le document ?",
+    "choices": [
+      "Trois",
+      "Cinq",
+      "Deux",
+      "Quatre"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment STP se comporte-t-il lors du démarrage d’un switch par rapport aux états de ports ?",
+    "choices": [
+      "Les ports passent par Listening puis Learning (environ 15s chacun)",
+      "Les ports sont immédiatement en Forwarding",
+      "Les ports restent en Blocking indéfiniment",
+      "Les ports passent d’abord en Disabled"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est l’impact de RSTP sur ces délais d’écoute et d’apprentissage ?",
+    "choices": [
+      "Ils sont réduits",
+      "Ils sont augmentés",
+      "Ils restent identiques",
+      "Ils disparaissent uniquement pour VLAN 1"
+    ],
+    "answer": 0
+  }
+]

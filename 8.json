@@ -1,0 +1,562 @@
+[
+  {
+    "question": "Quel est le rôle principal du NAT ?",
+    "choices": [
+      "Traduire des adresses IP entre un réseau interne et un réseau externe",
+      "Crypter automatiquement les paquets IP",
+      "Attribuer des VLANs aux interfaces",
+      "Remplacer complètement le routage"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie NAT ?",
+    "choices": [
+      "Network Address Translation",
+      "Network Access Tunneling",
+      "Node Address Transfer",
+      "Native Address Transport"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de NAT associe une adresse interne à une seule adresse publique fixe ?",
+    "choices": [
+      "NAT statique",
+      "NAT dynamique",
+      "PAT",
+      "NAT overload uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple du document, quelle commande configure un NAT statique ?",
+    "choices": [
+      "ip nat inside source static 192.168.10.254 209.165.201.5",
+      "ip nat source static 209.165.201.5 192.168.10.254",
+      "nat inside static 192.168.10.254 209.165.201.5",
+      "ip nat overload 192.168.10.254 209.165.201.5"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans la commande de NAT statique visible, quelle est l’adresse inside local ?",
+    "choices": [
+      "192.168.10.254",
+      "209.165.201.5",
+      "209.165.200.254",
+      "192.168.1.2"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans la commande de NAT statique visible, quelle est l’adresse inside global ?",
+    "choices": [
+      "209.165.201.5",
+      "192.168.10.254",
+      "209.165.200.1",
+      "192.168.1.2"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande désigne une interface comme interface NAT interne ?",
+    "choices": [
+      "ip nat inside",
+      "ip nat internal",
+      "nat inside enable",
+      "ip inside nat"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande désigne une interface comme interface NAT externe ?",
+    "choices": [
+      "ip nat outside",
+      "ip nat external",
+      "nat outside enable",
+      "ip outside nat"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple, quelle interface est configurée comme NAT inside ?",
+    "choices": [
+      "Serial0/1/0",
+      "Serial0/1/1",
+      "Loopback0",
+      "FastEthernet0/0"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple, quelle interface est configurée comme NAT outside ?",
+    "choices": [
+      "Serial0/1/1",
+      "Serial0/1/0",
+      "Loopback0",
+      "FastEthernet0/1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande permet d’afficher les traductions NAT actives ?",
+    "choices": [
+      "show ip nat translations",
+      "show nat table",
+      "show ip translations nat",
+      "show running-config nat"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande permet d’afficher les statistiques NAT ?",
+    "choices": [
+      "show ip nat statistics",
+      "show nat statistics ip",
+      "show ip nat counters",
+      "show translations statistics"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’affichage 'show ip nat translations', quelles colonnes apparaissent ?",
+    "choices": [
+      "Inside global, Inside local, Outside local, Outside global",
+      "Source local, Source remote, VLAN, Metric",
+      "IP source, MAC source, IP destination, MAC destination",
+      "ASN, RD, RT, Label"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que représente l’adresse 'inside local' ?",
+    "choices": [
+      "L’adresse réelle de l’hôte interne dans le réseau privé",
+      "L’adresse publique visible sur Internet",
+      "L’adresse du serveur externe",
+      "L’adresse MAC du routeur"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que représente l’adresse 'inside global' ?",
+    "choices": [
+      "L’adresse publique représentant l’hôte interne vers l’extérieur",
+      "L’adresse privée originale de l’hôte",
+      "L’adresse du routeur OSPF voisin",
+      "L’adresse IP de l’interface loopback"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans un affichage NAT statique, pourquoi une entrée peut-elle apparaître même sans flux TCP/UDP actif ?",
+    "choices": [
+      "Parce qu’une traduction statique permanente existe déjà",
+      "Parce que NAT supprime toujours les ports",
+      "Parce que l’ACL n’est pas encore appliquée",
+      "Parce que PAT est obligatoire"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de NAT utilise un pool d’adresses publiques ?",
+    "choices": [
+      "NAT dynamique",
+      "NAT statique",
+      "PAT local",
+      "NAT inverse"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande crée un pool d’adresses NAT dans le document ?",
+    "choices": [
+      "ip nat pool NAT-POOL1 209.165.200.226 209.165.200.240 netmask 255.255.255.224",
+      "nat pool NAT-POOL1 209.165.200.226 209.165.200.240 255.255.255.224",
+      "ip pool nat NAT-POOL1 209.165.200.226 209.165.200.240",
+      "ip nat inside pool NAT-POOL1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le nom du pool d’adresses publiques dans l’exemple ?",
+    "choices": [
+      "NAT-POOL1",
+      "POOL-NAT1",
+      "PUBLIC-NAT",
+      "INSIDE-POOL"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle plage d’adresses publiques est utilisée dans NAT-POOL1 ?",
+    "choices": [
+      "209.165.200.226 à 209.165.200.240",
+      "209.165.201.5 à 209.165.201.20",
+      "192.168.10.1 à 192.168.10.254",
+      "10.0.0.1 à 10.0.0.15"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel masque est associé au pool NAT-POOL1 ?",
+    "choices": [
+      "255.255.255.224",
+      "255.255.255.0",
+      "255.255.255.252",
+      "255.255.0.0"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel rôle joue l’ACL 1 dans la configuration NAT dynamique ?",
+    "choices": [
+      "Identifier quelles adresses internes peuvent être traduites",
+      "Bloquer tout le trafic externe",
+      "Définir les adresses publiques du pool",
+      "Créer automatiquement les interfaces inside/outside"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle ACL est utilisée dans les exemples NAT du document ?",
+    "choices": [
+      "access-list 1 permit 192.168.0.0 0.0.255.255",
+      "access-list 10 permit any",
+      "access-list 100 deny any",
+      "access-list 1 permit 10.0.0.0 0.255.255.255"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande associe une ACL à un pool NAT ?",
+    "choices": [
+      "ip nat inside source list 1 pool NAT-POOL1",
+      "ip nat source pool NAT-POOL1 list 1",
+      "nat inside list 1 use pool NAT-POOL1",
+      "ip nat pool NAT-POOL1 source list 1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans NAT dynamique, que se passe-t-il lorsqu’un hôte interne initie une connexion ?",
+    "choices": [
+      "Une adresse publique disponible du pool lui est temporairement attribuée",
+      "Son adresse privée est envoyée telle quelle sur Internet",
+      "Le routeur crée toujours une traduction statique permanente",
+      "Le trafic est bloqué jusqu’à création d’un VLAN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande affiche les traductions NAT de manière plus détaillée ?",
+    "choices": [
+      "show ip nat translation verbose",
+      "show ip nat detailed",
+      "show nat verbose all",
+      "show translations full"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que permet la commande 'clear ip nat translation *' en pratique ?",
+    "choices": [
+      "Effacer les traductions NAT actives",
+      "Supprimer le pool NAT de la configuration",
+      "Réinitialiser l’adresse IP de l’interface outside",
+      "Désactiver NAT définitivement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie PAT dans le contexte du NAT ?",
+    "choices": [
+      "Port Address Translation",
+      "Private Address Tunneling",
+      "Port Access Table",
+      "Packet Address Transport"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel mot-clé IOS indique l’utilisation de PAT ?",
+    "choices": [
+      "overload",
+      "extend",
+      "many-to-one",
+      "pat"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande configure PAT sur l’adresse de l’interface externe ?",
+    "choices": [
+      "ip nat inside source list 1 interface serial 0/1/1 overload",
+      "ip nat outside source list 1 interface serial 0/1/1 overload",
+      "ip nat inside source overload interface serial 0/1/1",
+      "ip pat source list 1 interface serial 0/1/1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Avec PAT, plusieurs hôtes internes partagent principalement :",
+    "choices": [
+      "Une même adresse publique grâce à des numéros de port différents",
+      "Une même adresse MAC",
+      "Une même adresse privée",
+      "Une même route statique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel avantage majeur PAT apporte-t-il ?",
+    "choices": [
+      "Économiser les adresses publiques en permettant plusieurs traductions sur une seule IP",
+      "Supprimer le besoin d’ACL",
+      "Créer automatiquement des routes par défaut",
+      "Remplacer totalement le routage dynamique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande configure un pool NAT avec surcharge (overload) ?",
+    "choices": [
+      "ip nat inside source list 1 pool NAT-POOL2 overload",
+      "ip nat pool NAT-POOL2 overload",
+      "ip nat source overload pool NAT-POOL2",
+      "nat pool NAT-POOL2 port overload"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple, quel second pool est utilisé avec overload ?",
+    "choices": [
+      "NAT-POOL2",
+      "NAT-POOL1",
+      "PAT-POOL1",
+      "OVERLOAD-POOL"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans 'show ip nat statistics', que signifie 'Hits' ?",
+    "choices": [
+      "Le nombre de paquets qui ont trouvé une traduction NAT",
+      "Le nombre d’ACL appliquées",
+      "Le nombre de routes statiques installées",
+      "Le nombre de voisins NAT"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans 'show ip nat statistics', que signifie 'Misses' ?",
+    "choices": [
+      "Le nombre de paquets n’ayant pas trouvé de traduction appropriée",
+      "Le nombre d’interfaces désactivées",
+      "Le nombre d’adresses du pool restantes",
+      "Le nombre de sessions TCP terminées"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie 'Total active translations' dans les statistiques NAT ?",
+    "choices": [
+      "Le nombre total de traductions NAT actuellement présentes",
+      "Le nombre total d’interfaces configurées",
+      "Le nombre de routes BGP apprises",
+      "Le nombre de VLANs actifs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans les statistiques NAT, que représentent les 'Inside interfaces' ?",
+    "choices": [
+      "Les interfaces marquées avec 'ip nat inside'",
+      "Les interfaces de loopback uniquement",
+      "Les interfaces shutdown",
+      "Les interfaces connectées à Internet"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans les statistiques NAT, que représentent les 'Outside interfaces' ?",
+    "choices": [
+      "Les interfaces marquées avec 'ip nat outside'",
+      "Les interfaces LAN internes",
+      "Les sous-interfaces VLAN",
+      "Les interfaces sans adresse IP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie 'Peak translations' dans l’affichage des statistiques NAT ?",
+    "choices": [
+      "Le nombre maximal de traductions atteint à un moment donné",
+      "Le nombre minimum de traductions possibles",
+      "Le nombre de pools configurés",
+      "Le nombre de commandes NAT invalides"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans les statistiques NAT, que représente 'Expired translations' ?",
+    "choices": [
+      "Le nombre de traductions arrivées à expiration",
+      "Le nombre d’interfaces supprimées",
+      "Le nombre de routes expirées dans OSPF",
+      "Le nombre de sessions BGP fermées"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi une ACL est-elle souvent utilisée avec NAT dynamique ou PAT ?",
+    "choices": [
+      "Pour sélectionner quelles adresses internes sont autorisées à être traduites",
+      "Pour choisir les ports séries du routeur",
+      "Pour définir le masque du pool public",
+      "Pour remplacer la commande overload"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de NAT est le plus adapté lorsqu’une seule adresse publique doit être partagée par plusieurs hôtes ?",
+    "choices": [
+      "PAT",
+      "NAT statique",
+      "NAT one-to-one",
+      "NAT inversé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de NAT est le plus adapté pour publier un serveur interne avec une IP publique fixe ?",
+    "choices": [
+      "NAT statique",
+      "PAT",
+      "NAT dynamique par pool",
+      "Overload sur interface"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de NAT utilise un ensemble d’adresses publiques et affecte l’une d’elles selon les besoins ?",
+    "choices": [
+      "NAT dynamique",
+      "NAT statique",
+      "PAT sur interface",
+      "NAT loopback"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans un affichage PAT, pourquoi voit-on souvent des numéros de port associés aux adresses ?",
+    "choices": [
+      "Parce que la différenciation des sessions se fait par les ports",
+      "Parce que l’adresse IP interne change à chaque paquet",
+      "Parce que NAT convertit tout trafic en TCP",
+      "Parce que les ports remplacent les adresses IP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quand on utilise overload sur une interface externe, quelle ressource publique est utilisée ?",
+    "choices": [
+      "L’adresse IP de l’interface outside",
+      "L’adresse IP de l’interface inside",
+      "Le router ID",
+      "Le masque du pool"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel élément différencie surtout NAT dynamique simple et PAT ?",
+    "choices": [
+      "PAT permet plusieurs traductions sur une même IP grâce aux ports",
+      "PAT utilise uniquement des adresses privées",
+      "NAT dynamique ne nécessite pas d’ACL",
+      "PAT n’utilise jamais d’interface outside"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi vérifier 'show running-config | include NAT' peut être utile ?",
+    "choices": [
+      "Pour retrouver rapidement les lignes de configuration NAT dans le running-config",
+      "Pour afficher les routes OSPF",
+      "Pour effacer les traductions NAT",
+      "Pour tester la connectivité Internet"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans une configuration NAT correcte, combien de zones doivent être identifiées sur le routeur ?",
+    "choices": [
+      "Deux : inside et outside",
+      "Trois : inside, dmz, outside obligatoirement",
+      "Une seule : outside",
+      "Quatre : LAN, WAN, VLAN, NAT"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Si aucune interface n’est marquée avec 'ip nat inside' ou 'ip nat outside', que se passe-t-il ?",
+    "choices": [
+      "Le NAT ne fonctionnera pas correctement",
+      "Le NAT se configurera automatiquement",
+      "Le routeur utilisera OSPF à la place",
+      "Les traductions seront créées uniquement pour ICMP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est l’objectif général des commandes 'show ip nat translations' et 'show ip nat statistics' ?",
+    "choices": [
+      "Vérifier et dépanner le fonctionnement du NAT",
+      "Configurer les pools NAT",
+      "Définir les ACL",
+      "Activer les interfaces séries"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans les exemples du document, quel équipement semble être le routeur configuré pour NAT ?",
+    "choices": [
+      "R2",
+      "R1",
+      "SW1",
+      "PE1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi PAT est-il souvent appelé NAT overload ?",
+    "choices": [
+      "Parce qu’il surcharge une seule adresse publique avec plusieurs sessions différenciées par ports",
+      "Parce qu’il surcharge le CPU du routeur",
+      "Parce qu’il désactive le pool NAT",
+      "Parce qu’il remplace l’ACL 1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de traduction apparaît comme 'extended' dans les statistiques NAT ?",
+    "choices": [
+      "Les traductions utilisant aussi les numéros de ports, comme avec PAT",
+      "Les traductions statiques one-to-one",
+      "Les routes OSPF redistribuées",
+      "Les interfaces loopback NATées"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel bénéfice opérationnel apporte la commande 'clear ip nat translation *' lors d’un labo ?",
+    "choices": [
+      "Réinitialiser les traductions pour retester proprement le comportement NAT",
+      "Supprimer définitivement NAT de l’IOS",
+      "Changer l’adresse IP publique automatiquement",
+      "Effacer la table de routage"
+    ],
+    "answer": 0
+  }
+]

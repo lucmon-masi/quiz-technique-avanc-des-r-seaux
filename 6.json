@@ -1,0 +1,642 @@
+[
+  {
+    "question": "Pourquoi un WAN est-il nécessaire par rapport à un simple LAN ?",
+    "choices": [
+      "Pour se connecter au-delà des limites géographiques d’un réseau local",
+      "Pour augmenter la vitesse d’un seul PC",
+      "Pour remplacer les VLANs",
+      "Pour chiffrer systématiquement tous les paquets"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels types de sites un WAN d’entreprise interconnecte-t-il typiquement ?",
+    "choices": [
+      "Campus principal, succursales, sites de télétravail, utilisateurs distants",
+      "Uniquement le datacenter",
+      "Uniquement les postes Wi‑Fi",
+      "Uniquement les serveurs web publics"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce qu’un WAN privé selon le document ?",
+    "choices": [
+      "Une connexion dédiée à un seul client",
+      "Une connexion partagée entre plusieurs clients via Internet",
+      "Un simple réseau local étendu",
+      "Un réseau exclusivement sans fil"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels avantages sont associés à un WAN privé ?",
+    "choices": [
+      "Niveau de service garanti, bande passante cohérente, sécurité accrue",
+      "Coût nul, aucune configuration, sécurité optionnelle",
+      "Bande passante variable, sécurité faible, latence élevée",
+      "Réduction du nombre de routeurs requis"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment est généralement fournie une connexion WAN publique ?",
+    "choices": [
+      "Par un ISP ou un opérateur télécom utilisant Internet",
+      "Par un câble direct entre deux PC",
+      "Par un simple routeur domestique sans ISP",
+      "Par un serveur DHCP local"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel inconvénient principal a un WAN public par rapport à un WAN privé ?",
+    "choices": [
+      "Niveaux de service et bande passante variables, sécurité non garantie",
+      "Impossibilité d’utiliser IPv6",
+      "Obligation d’utiliser uniquement des adresses privées",
+      "Nécessité d’un câblage fibre uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce qu’une topologie WAN point-to-point ?",
+    "choices": [
+      "Une connexion dédiée entre deux extrémités",
+      "Un réseau partagé entre plusieurs clients",
+      "Une étoile autour d’un hub",
+      "Un maillage complet de tous les sites"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel inconvénient majeur d’une topologie point-to-point est mentionné ?",
+    "choices": [
+      "Le coût élevé si beaucoup de liaisons sont nécessaires",
+      "L’impossibilité d’utiliser des lignes louées",
+      "L’absence totale de redondance",
+      "L’interdiction d’utiliser des routeurs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans une topologie Hub-and-Spoke, quel rôle joue le routeur 'hub' ?",
+    "choices": [
+      "Il centralise les liaisons et permet à chaque spoke de parler aux autres via lui",
+      "Il est uniquement un routeur de secours",
+      "Il agit comme simple switch de couche 2",
+      "Il n’a qu’un rôle de surveillance"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le principal risque d’une topologie Hub-and-Spoke ?",
+    "choices": [
+      "Le hub est un single point of failure",
+      "Les spokes ne peuvent jamais communiquer avec le hub",
+      "Les VLANs ne sont plus utilisables",
+      "Les adresses IP privées sont interdites"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que propose la topologie Dual-homed pour améliorer Hub-and-Spoke ?",
+    "choices": [
+      "Dupliquer les connexions pour ajouter de la redondance",
+      "Supprimer le hub",
+      "Transformer tous les spokes en hubs",
+      "Remplacer les routeurs par des switchs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce qu’une topologie Fully Meshed ?",
+    "choices": [
+      "Chaque site est relié à tous les autres via plusieurs liaisons virtuelles",
+      "Un seul lien partagé pour tous",
+      "Un maillage partiel uniquement vers le datacenter",
+      "Une étoile autour d’un hub unique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel avantage majeur a la topologie Fully Meshed ?",
+    "choices": [
+      "La tolérance maximale aux pannes",
+      "Le coût minimal de déploiement",
+      "L’absence complète de configuration",
+      "La suppression de tout routage dynamique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel problème pose une connexion à un seul ISP pour l’accès Internet ?",
+    "choices": [
+      "Une panne de lien ou de routeur côté opérateur coupe totalement l’accès",
+      "L’impossibilité d’utiliser IPv4 public",
+      "L’obligation de chiffrer tout le trafic",
+      "L’interdiction d’utiliser le Wi‑Fi"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est l’intérêt d’une connexion à deux ISP ?",
+    "choices": [
+      "Redondance, meilleure disponibilité, éventuel équilibrage de charge",
+      "Réduire à zéro les coûts de bande passante",
+      "Supprimer le besoin de pare-feu",
+      "Éviter complètement l’usage du routage BGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle précaution doit prendre une organisation avec deux ISP pour une vraie redondance ?",
+    "choices": [
+      "S’assurer que chaque ISP utilise un transporteur différent",
+      "Utiliser impérativement la même plage d’adresses IP",
+      "Désactiver tout routage dynamique",
+      "Utiliser uniquement IPv6"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans le routage IP classique, quel critère de base peut être utilisé par RIP ?",
+    "choices": [
+      "Le nombre minimal de routeurs traversés (nombre de sauts)",
+      "La bande passante maximale",
+      "Le délai de propagation",
+      "La latence mesurée sur chaque lien"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans le routage IP classique, quel critère de base peut être utilisé par OSPF ?",
+    "choices": [
+      "La somme des coûts/poids des liens empruntés",
+      "Le nombre de VLANs",
+      "Le nombre d’ACL traversées",
+      "L’adresse MAC du routeur suivant"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels besoins supplémentaires les opérateurs ont-ils par rapport à RIP/OSPF classiques ?",
+    "choices": [
+      "Même chemin par flux, prise en compte de l’usage des liens (TE) et contrainte de QoS",
+      "Suppression des routes dynamiques",
+      "Éviter tout routage multipath",
+      "Interdire l’usage de VPN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie 'mode connecté' dans le contexte des besoins opérateurs ?",
+    "choices": [
+      "Les paquets d’un flux doivent suivre le même chemin",
+      "Chaque paquet doit être indépendant",
+      "La session doit toujours utiliser des liens aléatoires",
+      "Le routage doit se faire sans état"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que vise le 'traffic engineering' (TE) évoqué dans le préambule MPLS ?",
+    "choices": [
+      "Optimiser l’utilisation de la bande passante et éviter la congestion",
+      "Supprimer le besoin de QoS",
+      "Réduire les tailles de MTU",
+      "Concentrer tout le trafic sur un seul lien"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel objectif QoS est mentionné pour les flux dans les réseaux opérateurs ?",
+    "choices": [
+      "Acheminer un flux en respectant certaines contraintes de qualité de service",
+      "Ignorer les priorités de trafic",
+      "Limiter tout trafic temps réel",
+      "Forcer le meilleur effort pour tous"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel problème pose la croissance des tables de routage IP classiques ?",
+    "choices": [
+      "La décision de routage devient plus lente",
+      "Les VLANs deviennent inutilisables",
+      "Les adresses MAC ne suffisent plus",
+      "Le TTL est insuffisant"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel bénéfice principal MPLS apporte-t-il en termes de performances ?",
+    "choices": [
+      "Une commutation plus rapide basée sur des labels",
+      "Une suppression du besoin de routeurs",
+      "Une substitution totale à Ethernet",
+      "Un chiffrement de bout en bout obligatoire"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Où MPLS insère-t-il le label dans le paquet ?",
+    "choices": [
+      "Entre les couches 2 et 3",
+      "À la fin de la charge utile",
+      "Dans le champ TTL",
+      "À la place de l’adresse MAC"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que contient la table MPLS utilisée pour commuter rapidement ?",
+    "choices": [
+      "Une association port/label d’entrée vers port/label de sortie",
+      "Une liste d’ASN",
+      "Une table ARP étendue",
+      "Une liste de VLAN et de MAC"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment est décrite une infrastructure MPLS dans le document ?",
+    "choices": [
+      "Un réseau privé de bout en bout géré par un opérateur, ne transitant pas sur Internet",
+      "Un simple VPN IPsec sur Internet public",
+      "Un LAN local avec VLANs",
+      "Un réseau de niveau 1 uniquement optique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Sur quoi se basent les décisions de transfert MPLS ?",
+    "choices": [
+      "Sur des étiquettes (labels) plutôt que sur la destination de couche 3",
+      "Uniquement sur l’adresse MAC",
+      "Uniquement sur le numéro de port TCP",
+      "Sur le TTL uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "MPLS a été conçu pour supporter :",
+    "choices": [
+      "De nombreux protocoles de couche 3",
+      "Uniquement IPv4",
+      "Uniquement IPv6",
+      "Uniquement IPX/SPX"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment MPLS est-il souvent décrit en termes de couche OSI ?",
+    "choices": [
+      "Comme un protocole de niveau 2,5",
+      "Comme un protocole strictement de niveau 3",
+      "Comme un protocole de niveau 4",
+      "Comme un protocole de niveau 1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment fonctionne IP en mode routage classique ?",
+    "choices": [
+      "En mode non connecté, chaque datagramme est indépendant",
+      "En mode connecté, avec circuit virtuel obligatoire",
+      "En mode broadcast permanent",
+      "Uniquement en unicast fiable"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que contient chaque ligne d’une table de routage IP classique ?",
+    "choices": [
+      "Un réseau de destination et un port/interface de sortie",
+      "Une liste de labels MPLS",
+      "Une liste de VLANs autorisés",
+      "Une association MAC/VLAN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait un routeur IP classique à la réception d’un datagramme ?",
+    "choices": [
+      "Il choisit le next-hop approprié, met à jour les adresses MAC source/destination et conserve les adresses IP",
+      "Il change les adresses IP source/destination",
+      "Il supprime le datagramme après un saut",
+      "Il envoie le paquet vers tous les ports"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi le routage IP classique est-il gourmand en ressources pour un même flux ?",
+    "choices": [
+      "Parce que le calcul de next-hop et la consultation de la table de routage sont répétés pour chaque paquet et chaque routeur intermédiaire",
+      "Parce qu’il faut chiffrer chaque paquet individuellement",
+      "Parce qu’il doit recalculer un LSP pour chaque paquet",
+      "Parce qu’il réalloue une adresse IP à chaque saut"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le principe de base de MPLS selon le document ?",
+    "choices": [
+      "La commutation de labels",
+      "Le chiffrement de bout en bout",
+      "Le routage à plat sans table",
+      "Le broadcast permanent"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Où sont placés les labels MPLS dans le paquet ?",
+    "choices": [
+      "Entre les en-têtes de niveau 2 et de niveau 3",
+      "À la place du header IP",
+      "À la fin de la trame Ethernet",
+      "Dans le champ VLAN tag"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quand les labels MPLS sont-ils insérés et retirés ?",
+    "choices": [
+      "Insérés à l’entrée du réseau MPLS, retirés à sa sortie",
+      "Insérés à chaque routeur intermédiaire, retirés au dernier routeur seulement",
+      "Insérés uniquement au dernier saut",
+      "Jamais retirés, ils sortent sur Internet"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Les routeurs MPLS intermédiaires doivent-ils consulter l’en-tête IP pour acheminer un paquet labelisé ?",
+    "choices": [
+      "Non, ils se contentent de lire et modifier les labels",
+      "Oui, ils recalculent le routage IP complet",
+      "Oui, mais seulement sur le premier routeur",
+      "Oui, uniquement sur le dernier routeur"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels sont les routeurs situés au cœur du réseau MPLS ?",
+    "choices": [
+      "Les LSR (Label Switch(ed) Router)",
+      "Les LER uniquement",
+      "Les routeurs d’accès uniquement",
+      "Les CPE clients"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le rôle principal des LSR au cœur du réseau ?",
+    "choices": [
+      "Lire les labels et commuter, sans lire les adresses IP une fois le chemin établi",
+      "Traduire les adresses IP en MAC",
+      "Gérer l’authentification des utilisateurs",
+      "Fournir des services DHCP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi peuvent être associés les labels MPLS ?",
+    "choices": [
+      "À un chemin, une destination, une source, une application, un critère de QoS ou une combinaison",
+      "Unilatéralement à un seul port physique",
+      "Uniquement à un VLAN ID",
+      "Uniquement à une adresse MAC"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de service important peut être créé grâce à MPLS selon le document ?",
+    "choices": [
+      "Des VPN de niveau 3",
+      "Uniquement des VPN de niveau 2",
+      "Uniquement des tunnels GRE",
+      "Des VLAN privés sur Internet"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment s’appellent les routeurs d’accès en environnement MPLS ?",
+    "choices": [
+      "LER (Label Edge Router)",
+      "CSR (Core Switch Router)",
+      "CPE-Label",
+      "ASBR"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment appelle-t-on un LER à l’entrée du domaine MPLS ?",
+    "choices": [
+      "Ingress LSR",
+      "Core LSR",
+      "Transit LSR",
+      "ASBR In"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment appelle-t-on un LER à la sortie du domaine MPLS ?",
+    "choices": [
+      "Egress LSR",
+      "Exit Core",
+      "Spoke LSR",
+      "Customer Edge"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le rôle des Ingress LSR ?",
+    "choices": [
+      "Insérer les labels MPLS dans les paquets entrants",
+      "Retirer les labels",
+      "Redistribuer le routage dans OSPF",
+      "Assigner des adresses MAC"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le rôle des Egress LSR ?",
+    "choices": [
+      "Retirer les labels MPLS à la sortie",
+      "Ajouter des labels supplémentaires",
+      "Changer les adresses IP source",
+      "Traduire le trafic en IPv6"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Avant de pouvoir établir des chemins MPLS individuels, que doit garantir le protocole IGP du backbone ?",
+    "choices": [
+      "Que tous les routeurs du système autonome peuvent se joindre",
+      "Que toutes les adresses IP sont publiques",
+      "Que tous les liens sont de même coût",
+      "Que le TTL est identique partout"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment s’appelle le chemin établi à l’aide des labels dans MPLS ?",
+    "choices": [
+      "LSP (Label Switched Path)",
+      "LSA (Link State Path)",
+      "TE Tunnel",
+      "VRF Route"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce qu’une FEC (Forwarding Equivalent Class) ?",
+    "choices": [
+      "Un groupe de paquets qui suivront le même LSP et auront le même mode de forwarding",
+      "Un type de route OSPF",
+      "Un tunnel GRE spécifique",
+      "Une classe de VLAN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment les paquets IP sont-ils classés en FEC ?",
+    "choices": [
+      "Par les Ingress LSR à l’entrée du backbone MPLS",
+      "Par chaque routeur de cœur",
+      "Par les Egress LSR uniquement",
+      "Par les CPE côté client"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels critères servent en général à définir les FEC ?",
+    "choices": [
+      "Les adresses IP source/destination, éventuellement QoS et Traffic Engineering",
+      "Uniquement le port TCP",
+      "Uniquement le VLAN ID",
+      "Uniquement l’adresse MAC source"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel protocole de calcul de chemin contraint est cité pour le TE dans MPLS ?",
+    "choices": [
+      "CSPF (Constraint Shortest Path First)",
+      "RIPng",
+      "IS-IS Lite",
+      "LACP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment les LSR à l’intérieur du backbone traitent-ils les labels pour une FEC donnée ?",
+    "choices": [
+      "Ils affectent localement un label et le propagent à leurs voisins",
+      "Ils recalculent la FEC à chaque saut",
+      "Ils suppriment les labels puis routent en IP",
+      "Ils convertissent tous les labels en VLANs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Les LSP sont-ils bidirectionnels ou unidirectionnels selon le document ?",
+    "choices": [
+      "Unidirectionnels",
+      "Toujours bidirectionnels",
+      "Ni l’un ni l’autre",
+      "Dépendent d’OSPF"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la première table construite par un routeur MPLS ?",
+    "choices": [
+      "La LIB (Label Information Base)",
+      "La LFIB uniquement",
+      "La table ARP",
+      "La VRF table"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que contient la table LIB ?",
+    "choices": [
+      "Pour chaque préfixe IP, la liste des labels attribués par les LSR voisins",
+      "Uniquement les VLANs",
+      "Uniquement les adresses MAC",
+      "Uniquement les FEC sans labels"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que représente la LFIB (Label Forwarding Information Base) ?",
+    "choices": [
+      "La table dérivée de la LIB et de la table de routage ne conservant que les labels du meilleur prochain saut",
+      "La table brute de tous les labels possibles",
+      "La table des routeurs clients",
+      "La table des interfaces physiques"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert la LFIB dans le routeur MPLS ?",
+    "choices": [
+      "À commuter les paquets labelisés",
+      "À choisir le meilleur ISP",
+      "À traduire les VLANs",
+      "À stocker les ACL"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie LSR dans la terminologie MPLS ?",
+    "choices": [
+      "Label Switch Router",
+      "Layer Session Router",
+      "Local Source Route",
+      "Link State Router"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie LER dans la terminologie MPLS ?",
+    "choices": [
+      "Label Edge Router",
+      "Local Edge Relay",
+      "Logical Ethernet Router",
+      "Link Edge Repeater"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie LSP dans la terminologie MPLS ?",
+    "choices": [
+      "Label Switching Path",
+      "Local Switched Port",
+      "Loopback Service Path",
+      "Link State Path"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie LFIB dans la terminologie MPLS ?",
+    "choices": [
+      "Label Forwarding Information Base",
+      "Local FEC Index Buffer",
+      "Link Frame Information Block",
+      "Label Filter Indexed Base"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pour des paquets appartenant à une même FEC, comment évolue le label utilisé ?",
+    "choices": [
+      "Le numéro de label reste identique pour ces paquets au sein de la FEC",
+      "Il change à chaque routeur de manière aléatoire",
+      "Il est supprimé après le premier saut",
+      "Il est remplacé par l’adresse IP source"
+    ],
+    "answer": 0
+  }
+]

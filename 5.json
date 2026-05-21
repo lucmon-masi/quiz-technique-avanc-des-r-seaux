@@ -1,0 +1,1262 @@
+[
+  {
+    "question": "Quels sont les trois grands composants d’une configuration BGP selon le document ?",
+    "choices": [
+      "Les paramètres de session BGP, l’initialisation de l’address family et l’activation de l’address family sur le voisin",
+      "Le routage statique, STP et ACL",
+      "L’adresse MAC, le VLAN natif et le root bridge",
+      "Le protocole ARP, NAT et DHCP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que comprennent les paramètres de session BGP ?",
+    "choices": [
+      "L’ASN du pair, l’authentification, les timers keepalive et les adresses source/destination de la session",
+      "Uniquement le mot de passe MD5",
+      "Uniquement l’adresse IP du routeur local",
+      "Seulement les politiques de redistribution"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Où se font l’annonce de réseaux et l’agrégation dans BGP selon le document ?",
+    "choices": [
+      "Dans l’address family",
+      "Uniquement dans le mode interface",
+      "Dans les lignes VTY",
+      "Dans la table ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi faut-il activer l’address family sur un pair BGP ?",
+    "choices": [
+      "Pour permettre à BGP d’initier ou d’accepter une session avec ce voisin",
+      "Pour attribuer automatiquement une adresse IP",
+      "Pour convertir une session iBGP en eBGP",
+      "Pour désactiver les timers BGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande initialise le processus BGP globalement ?",
+    "choices": [
+      "router bgp as-number",
+      "bgp enable as-number",
+      "ip bgp start as-number",
+      "router-id bgp as-number"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel élément est recommandé comme bonne pratique dans une configuration BGP ?",
+    "choices": [
+      "Configurer statiquement le BGP router ID",
+      "Toujours laisser le RID dynamique",
+      "Toujours utiliser l’adresse IP la plus basse",
+      "Désactiver l’address family IPv4"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Si le BGP router ID n’est pas configuré statiquement, comment est-il choisi en priorité ?",
+    "choices": [
+      "Avec la plus haute IP d’une interface loopback",
+      "Avec la plus basse IP active",
+      "Avec l’adresse MAC la plus faible",
+      "Avec l’ASN le plus élevé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "S’il n’y a pas d’interface loopback, comment le RID dynamique est-il choisi ?",
+    "choices": [
+      "Avec la plus haute adresse IP parmi les interfaces actives up",
+      "Avec la première adresse IP configurée",
+      "Avec l’adresse du voisin eBGP",
+      "Avec l’adresse IP de l’interface shutdown"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il lorsque le BGP router ID change ?",
+    "choices": [
+      "Toutes les sessions BGP sont réinitialisées et doivent être réétablies",
+      "Seules les sessions eBGP sont conservées",
+      "Rien ne se passe",
+      "La table ARP est vidée"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande configure l’adresse IP et l’ASN du voisin BGP ?",
+    "choices": [
+      "neighbor ip-address remote-as as-number",
+      "neighbor ip-address activate",
+      "bgp neighbor as-number ip-address",
+      "peer ip-address local-as as-number"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi peut-il être utile de spécifier une interface source pour une session BGP ?",
+    "choices": [
+      "Parce que le paquet BGP reçu est associé au voisin selon son adresse IP source",
+      "Parce que BGP exige toujours une loopback",
+      "Parce que cela change automatiquement l’ASN",
+      "Parce que cela désactive le next hop"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il si l’adresse IP source du paquet BGP ne correspond à aucune entrée de la table de voisins ?",
+    "choices": [
+      "Le paquet est rejeté car il ne peut pas être associé à un voisin",
+      "Le paquet est converti en UPDATE",
+      "Le paquet est accepté mais non routé",
+      "Le paquet est redirigé vers le router ID"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande permet de définir l’interface source d’une session BGP pour un voisin ?",
+    "choices": [
+      "neighbor ip-address update-source interface-id",
+      "neighbor ip-address source interface-id",
+      "bgp source-interface interface-id",
+      "neighbor update-interface interface-id"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel mécanisme d’authentification optionnel est mentionné pour BGP ?",
+    "choices": [
+      "MD5",
+      "SHA-512 obligatoire",
+      "TLS natif",
+      "Kerberos"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande active l’authentification BGP avec mot de passe ?",
+    "choices": [
+      "neighbor ip-address password password",
+      "bgp authentication password",
+      "neighbor ip-address md5 password",
+      "peer password enable"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel timer par défaut impose qu’un paquet soit reçu toutes les 3 minutes pour maintenir la session BGP ?",
+    "choices": [
+      "Le hold timer",
+      "Le connect retry timer",
+      "Le ARP timer",
+      "Le flush timer"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la valeur par défaut du hold timer BGP mentionnée dans ce support ?",
+    "choices": [
+      "180 secondes",
+      "60 secondes",
+      "40 secondes",
+      "15 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quelle fréquence BGP envoie-t-il un KEEPALIVE par défaut ?",
+    "choices": [
+      "Toutes les 60 secondes",
+      "Toutes les 180 secondes",
+      "Toutes les 10 secondes",
+      "Toutes les 30 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Les timers BGP peuvent être modifiés :",
+    "choices": [
+      "Au niveau du processus ou par session de voisin",
+      "Uniquement globalement",
+      "Uniquement sur les sessions iBGP",
+      "Uniquement si MD5 est activé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande permet de modifier les timers BGP pour un voisin ?",
+    "choices": [
+      "neighbor ip-address timers keepalive holdtime [minimum-holdtime]",
+      "neighbor ip-address holdtime keepalive",
+      "bgp timers neighbor keepalive holdtime",
+      "neighbor ip-address session-timer"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande initialise une address family spécifique dans BGP ?",
+    "choices": [
+      "address-family afi safi",
+      "family-address afi safi",
+      "bgp afi safi enable",
+      "address afi safi"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels sont des exemples d’AFI cités dans le document ?",
+    "choices": [
+      "IPv4 et IPv6",
+      "TCP et UDP",
+      "OSPF et EIGRP",
+      "Access et Trunk"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels sont des exemples de SAFI cités dans le document ?",
+    "choices": [
+      "Unicast et Multicast",
+      "TCP et ICMP",
+      "Loopback et Transit",
+      "Internal et External"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande active l’address family pour un voisin BGP ?",
+    "choices": [
+      "neighbor ip-address activate",
+      "neighbor ip-address enable-af",
+      "address-family activate neighbor",
+      "bgp neighbor ip-address up"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Sous IOS, que se passe-t-il par défaut concernant l’IPv4 address family ?",
+    "choices": [
+      "Elle est activée par défaut",
+      "Elle est désactivée par défaut",
+      "Elle n’existe pas",
+      "Elle est active seulement pour iBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande désactive l’activation automatique de l’IPv4 address family ?",
+    "choices": [
+      "no bgp default ipv4-unicast",
+      "no bgp auto-ipv4",
+      "disable bgp ipv4-af",
+      "no address-family ipv4"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple simple eBGP, quel routeur utilise l’IPv4 address family activée par défaut ?",
+    "choices": [
+      "R1",
+      "R2",
+      "Les deux",
+      "Aucun des deux"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple simple eBGP, quel routeur désactive l’IPv4 address family par défaut et l’active manuellement pour son voisin ?",
+    "choices": [
+      "R2",
+      "R1",
+      "Les deux",
+      "Aucun"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel mot de passe est utilisé pour l’authentification dans l’exemple simple eBGP ?",
+    "choices": [
+      "CISCOBGP",
+      "CISCO",
+      "BGP123",
+      "HELLO179"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels timers BGP sont configurés sur R1 dans l’exemple ?",
+    "choices": [
+      "Hello 10 secondes et hold 40 secondes",
+      "Hello 15 secondes et hold 50 secondes",
+      "Hello 60 secondes et hold 180 secondes",
+      "Hello 5 secondes et hold 20 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels timers BGP sont configurés sur R2 dans l’exemple ?",
+    "choices": [
+      "Hello 15 secondes et hold 50 secondes",
+      "Hello 10 secondes et hold 40 secondes",
+      "Hello 60 secondes et hold 180 secondes",
+      "Hello 20 secondes et hold 90 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande permet de vérifier un résumé des sessions BGP ?",
+    "choices": [
+      "show bgp afi safi summary",
+      "show ip bgp neighbors",
+      "show bgp all routes",
+      "show route bgp brief"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle information apparaît parmi les premiers éléments affichés dans show bgp ipv4 unicast summary ?",
+    "choices": [
+      "Le BGP RID et la version de table",
+      "La table ARP et le VLAN natif",
+      "Le root bridge et le coût STP",
+      "Le port TCP source uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie la colonne Up/Down dans le résumé BGP ?",
+    "choices": [
+      "Depuis combien de temps la session BGP est active",
+      "Le nombre de routes down",
+      "Le nombre de voisins actifs et inactifs",
+      "La charge CPU du routeur"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi les anciennes commandes comme show ip bgp summary sont-elles moins adaptées selon le document ?",
+    "choices": [
+      "Parce qu’elles sont antérieures à MP-BGP et structurent moins bien les capacités multiprotocoles actuelles",
+      "Parce qu’elles ne fonctionnent plus sous IOS",
+      "Parce qu’elles n’affichent pas les voisins eBGP",
+      "Parce qu’elles sont réservées à IPv6"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande donne l’état de session, les timers et d’autres infos essentielles pour un voisin spécifique ?",
+    "choices": [
+      "show bgp afi safi neighbors ip-address",
+      "show bgp afi safi summary",
+      "show ip route bgp",
+      "show neighbor tcp bgp"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À combien le hold time négocié arrive-t-il dans l’exemple selon les paramètres de R1 ?",
+    "choices": [
+      "40 secondes",
+      "50 secondes",
+      "60 secondes",
+      "180 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Combien de tables BGP sont utilisées pour maintenir les chemins et attributs d’un préfixe ?",
+    "choices": [
+      "Trois",
+      "Deux",
+      "Quatre",
+      "Une seule"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle table contient les routes NLRI dans leur forme originale avant traitement des politiques entrantes ?",
+    "choices": [
+      "Adj-RIB-In",
+      "Loc-RIB",
+      "Adj-RIB-Out",
+      "Global RIB"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi la table Adj-RIB-In est-elle purgée après traitement ?",
+    "choices": [
+      "Pour économiser de la mémoire",
+      "Pour accélérer STP",
+      "Pour permettre l’authentification MD5",
+      "Pour réinitialiser le RID"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle table contient toutes les routes NLRI locales ou reçues d’autres pairs BGP ?",
+    "choices": [
+      "Loc-RIB",
+      "Adj-RIB-In",
+      "Adj-RIB-Out",
+      "ARP Cache"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle table est utilisée pour présenter les routes à la table de routage IP ?",
+    "choices": [
+      "Loc-RIB",
+      "Adj-RIB-In",
+      "Adj-RIB-Out",
+      "TCAM"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle table contient les routes après traitement des politiques sortantes ?",
+    "choices": [
+      "Adj-RIB-Out",
+      "Loc-RIB",
+      "Adj-RIB-In",
+      "FIB"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande installe un préfixe dans la table BGP Loc-RIB ?",
+    "choices": [
+      "network network mask subnet-mask [route-map route-map-name]",
+      "neighbor ip-address advertise network",
+      "redistribute bgp network mask",
+      "ip route network mask bgp"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert optionnellement le route-map dans la commande network ?",
+    "choices": [
+      "À définir des attributs BGP spécifiques lors de l’installation du préfixe dans la Loc-RIB",
+      "À créer automatiquement un voisin",
+      "À activer le next-hop-self",
+      "À configurer le route reflector"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que recherche le processus BGP lorsqu’une instruction network est configurée ?",
+    "choices": [
+      "Une correspondance exacte du préfixe dans la RIB globale",
+      "Une correspondance approximative dans la table ARP",
+      "Un voisin avec le même ASN",
+      "Un chemin OSPF de plus faible coût"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels types de routes peuvent correspondre à une instruction network ?",
+    "choices": [
+      "Réseau connecté, connecté secondaire ou route issue d’un protocole de routage",
+      "Uniquement routes statiques",
+      "Uniquement routes OSPF",
+      "Uniquement routes directement connectées"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels attributs sont définis lorsqu’un réseau connecté est injecté dans BGP ?",
+    "choices": [
+      "Next-hop 0.0.0.0, origin i et weight 32768",
+      "Next-hop externe, MED 0 et origin ?",
+      "LOCAL_PREF 100 et weight 0",
+      "AS_PATH local et MED 20"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels attributs sont définis lorsqu’une route statique ou issue d’un protocole de routage est injectée dans BGP ?",
+    "choices": [
+      "Next-hop égal au next-hop de la RIB, origin i, weight 32768 et MED basé sur la métrique IGP",
+      "Next-hop 0.0.0.0, origin ?, weight 0",
+      "LOCAL_PREF 32768 et MED 100",
+      "AS_PATH vide et next-hop loopback"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple, quelle route est injectée dans BGP via redistribution OSPF et non via une instruction network ?",
+    "choices": [
+      "La loopback de R5",
+      "La loopback de R1",
+      "La loopback de R3",
+      "La loopback de R4"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Toutes les routes présentes dans la Loc-RIB sont-elles forcément annoncées ou installées dans la RIB globale ?",
+    "choices": [
+      "Non",
+      "Oui, toujours",
+      "Oui, seulement en eBGP",
+      "Oui, seulement avec next-hop-self"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la première étape du traitement d’une route reçue d’un pair BGP ?",
+    "choices": [
+      "La stocker dans Adj-RIB-In puis appliquer la politique entrante",
+      "L’installer directement dans la RIB globale",
+      "La convertir en route statique",
+      "La placer dans Adj-RIB-Out"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la deuxième étape du traitement d’une route BGP reçue ?",
+    "choices": [
+      "Mettre à jour la Loc-RIB puis vider Adj-RIB-In pour économiser de la mémoire",
+      "Mettre à jour la table ARP",
+      "Envoyer immédiatement un UPDATE à tous les voisins",
+      "Supprimer la route si elle vient d’un pair eBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que vérifie la validité d’une route BGP à l’étape 3 du traitement ?",
+    "choices": [
+      "Que la route est valide et que le next-hop est résolvable dans la RIB globale",
+      "Que l’interface est en trunk",
+      "Que le VLAN natif est correct",
+      "Que le routeur ID est identique à celui du voisin"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il si une route échoue au contrôle de validité ou de next-hop ?",
+    "choices": [
+      "Elle reste dans la Loc-RIB mais n’est pas traitée plus loin",
+      "Elle est immédiatement installée dans la RIB globale",
+      "Elle est convertie en route connected",
+      "Elle est annoncée uniquement aux voisins iBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle étape du traitement BGP identifie le meilleur chemin ?",
+    "choices": [
+      "L’étape 4",
+      "L’étape 1",
+      "L’étape 2",
+      "L’étape 5"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait l’étape 5 du traitement BGP ?",
+    "choices": [
+      "Installe le meilleur chemin dans la RIB globale, applique la politique sortante, remplit Adj-RIB-Out et annonce aux pairs",
+      "Envoie uniquement des KEEPALIVE",
+      "Réinitialise la session",
+      "Supprime toutes les routes non locales"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande affiche le contenu de la base BGP (Loc-RIB) ?",
+    "choices": [
+      "show bgp afi safi",
+      "show ip route bgp",
+      "show bgp neighbors",
+      "show bgp summary"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Une entrée dans la Loc-RIB peut-elle contenir plusieurs chemins pour un même préfixe ?",
+    "choices": [
+      "Oui",
+      "Non, jamais",
+      "Uniquement en eBGP",
+      "Uniquement avec des confédérations"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel code d’origine voit-on pour des routes apprises via une instruction network ?",
+    "choices": [
+      "i",
+      "?",
+      "e",
+      "l"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel code d’origine voit-on pour des routes redistribuées ?",
+    "choices": [
+      "?",
+      "i",
+      "e",
+      "b"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande affiche tous les chemins et attributs BGP pour une route spécifique ?",
+    "choices": [
+      "show bgp afi safi network",
+      "show ip route network",
+      "show bgp network summary",
+      "show bgp path all"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle table est spécifique à chaque voisin BGP et permet de voir les routes annoncées à ce voisin ?",
+    "choices": [
+      "Adj-RIB-Out",
+      "Loc-RIB",
+      "Adj-RIB-In",
+      "Global RIB"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande affiche les routes annoncées à un voisin spécifique ?",
+    "choices": [
+      "show bgp afi safi neighbors ip-address advertised-routes",
+      "show ip route advertised",
+      "show bgp afi safi summary",
+      "show neighbor routes advertised"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que reflète l’adresse next-hop dans Adj-RIB-Out selon le document ?",
+    "choices": [
+      "L’adresse telle qu’elle est modifiée au moment de l’annonce au pair",
+      "Toujours l’adresse 0.0.0.0",
+      "Toujours la loopback du voisin",
+      "Toujours l’adresse du router ID"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande permet d’afficher les routes BGP dans la table de routage IP globale ?",
+    "choices": [
+      "show ip route bgp",
+      "show bgp afi safi",
+      "show bgp neighbors",
+      "show ip route ospf"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle distance administrative est associée aux préfixes eBGP selon le document ?",
+    "choices": [
+      "20",
+      "90",
+      "110",
+      "200"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle distance administrative est associée aux préfixes iBGP selon le document ?",
+    "choices": [
+      "200",
+      "20",
+      "110",
+      "1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Les sessions BGP sont toujours de quel type topologique ?",
+    "choices": [
+      "Point à point entre deux routeurs",
+      "Broadcast multi-accès",
+      "Multicast",
+      "Hub-and-spoke obligatoire"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi le besoin d’iBGP apparaît-il souvent dans un AS ?",
+    "choices": [
+      "Quand plusieurs politiques de routage sont nécessaires ou qu’une connectivité de transit est fournie entre AS",
+      "Uniquement pour remplacer OSPF",
+      "Seulement quand il n’y a pas de route par défaut",
+      "Uniquement si le réseau est en IPv6"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi redistribuer toute la table BGP dans un IGP n’est-il pas viable ?",
+    "choices": [
+      "À cause de la scalabilité, du routage personnalisé BGP et de la perte des path attributes",
+      "Parce que les IGP ne supportent pas IPv4",
+      "Parce que les routeurs refusent les routes externes",
+      "Parce que TCP port 179 serait bloqué"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi les IGP ne sont-ils pas adaptés pour transporter la table Internet complète selon le support ?",
+    "choices": [
+      "Parce qu’ils ne passent pas à l’échelle de centaines de milliers de préfixes IPv4",
+      "Parce qu’ils ne supportent pas les interfaces loopback",
+      "Parce qu’ils n’utilisent pas de métrique",
+      "Parce qu’ils ne supportent pas l’authentification"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi seul BGP peut-il conserver correctement les path attributes d’un bout à l’autre de l’AS ?",
+    "choices": [
+      "Parce que les IGP ne maintiennent pas tous les attributs BGP",
+      "Parce que les IGP n’ont pas de table de routage",
+      "Parce que les ACL filtrent les attributs",
+      "Parce que les route reflectors les suppriment"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle solution permet un forwarding correct entre AS dans l’exemple avec R2, R3 et R4 ?",
+    "choices": [
+      "Établir un full mesh iBGP entre tous les routeurs concernés",
+      "Redistribuer tout BGP dans OSPF",
+      "Utiliser uniquement des routes statiques",
+      "Désactiver iBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi les pairs iBGP n’ajoutent-ils pas leur ASN dans AS_PATH ?",
+    "choices": [
+      "Parce que cela ferait échouer le contrôle de validité et empêcherait l’installation du préfixe",
+      "Parce que iBGP n’utilise pas AS_PATH",
+      "Parce que l’ASN est toujours 0 en iBGP",
+      "Parce que AS_PATH est réservé à eBGP uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle règle du RFC 4271 cause l’exigence de full mesh iBGP ?",
+    "choices": [
+      "Une route apprise d’un pair iBGP ne peut pas être annoncée à un autre pair iBGP",
+      "Une route eBGP ne peut jamais entrer en iBGP",
+      "Une route iBGP doit toujours être redistribuée dans un IGP",
+      "Une route iBGP doit toujours être annoncée à tous les pairs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle formule donne le nombre de sessions nécessaires dans un full mesh iBGP ?",
+    "choices": [
+      "n(n−1)/2",
+      "n^2",
+      "2n+1",
+      "n!"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Combien de sessions faut-il pour un full mesh de 10 routeurs selon le document ?",
+    "choices": [
+      "45",
+      "10",
+      "90",
+      "20"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi le peering sur adresses loopback est-il préférable ?",
+    "choices": [
+      "Parce que l’interface loopback est virtuelle et reste toujours up",
+      "Parce qu’elle réduit l’ASN",
+      "Parce qu’elle supprime le besoin d’IGP",
+      "Parce qu’elle transforme iBGP en eBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est une condition pour établir des sessions iBGP via loopback ?",
+    "choices": [
+      "Annoncer les loopbacks dans un IGP et utiliser update-source",
+      "Désactiver TCP 179",
+      "Utiliser STP sur les loopbacks",
+      "Avoir le même router ID sur tous les routeurs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il si on change seulement le voisin pour viser la loopback distante sans définir update-source ?",
+    "choices": [
+      "La session peut échouer car la source réelle reste celle de l’interface sortante",
+      "La session devient automatiquement multi-hop et fonctionne toujours",
+      "Le voisin apprend l’adresse loopback automatiquement",
+      "Le routeur remplace la source par le RID"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la valeur TTL par défaut des paquets eBGP selon le document ?",
+    "choices": [
+      "1",
+      "255",
+      "64",
+      "128"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la valeur TTL par défaut des paquets iBGP selon le document ?",
+    "choices": [
+      "255",
+      "1",
+      "64",
+      "180"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi une session multi-hop n’est-elle pas possible par défaut en eBGP ?",
+    "choices": [
+      "Parce que le TTL eBGP vaut 1 et les paquets expirent en transit",
+      "Parce que eBGP n’utilise pas TCP",
+      "Parce que le next-hop est toujours 0.0.0.0",
+      "Parce que les pairs externes refusent les UPDATE"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait un routeur annonçant une route en eBGP concernant le next hop ?",
+    "choices": [
+      "Il modifie le BGP next hop avec l’adresse IP source de la connexion BGP",
+      "Il laisse toujours le next hop inchangé",
+      "Il met automatiquement 0.0.0.0",
+      "Il utilise le router ID comme next hop"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait un routeur annonçant une route en eBGP concernant AS_PATH ?",
+    "choices": [
+      "Il ajoute (prepend) son ASN à l’AS_PATH existant",
+      "Il supprime l’AS_PATH",
+      "Il remplace l’AS_PATH par LOCAL_PREF",
+      "Il le laisse toujours vide"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que vérifie le routeur recevant une route eBGP concernant AS_PATH ?",
+    "choices": [
+      "Que l’AS_PATH ne contient pas son propre ASN local",
+      "Que l’AS_PATH est toujours vide",
+      "Que l’AS_PATH contient exactement deux AS",
+      "Que l’AS_PATH correspond au router ID"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi une route BGP peut-elle ne pas être annoncée à d’autres pairs lorsqu’elle passe d’eBGP vers iBGP ?",
+    "choices": [
+      "À cause d’un échec du contrôle d’accessibilité du next hop",
+      "À cause d’une absence de TCP",
+      "À cause d’un mauvais VLAN natif",
+      "À cause d’un blocage STP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que font les pairs iBGP avec l’adresse next-hop si elle est différente de 0.0.0.0 ?",
+    "choices": [
+      "Ils ne la modifient pas",
+      "Ils la remplacent toujours par leur loopback",
+      "Ils la remplacent toujours par 0.0.0.0",
+      "Ils la suppriment"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle condition doit remplir le next hop pour qu’un préfixe soit valide et annoncé ?",
+    "choices": [
+      "Être résolvable dans la RIB globale",
+      "Avoir le même ASN que le routeur local",
+      "Être dans la même loopback",
+      "Être une adresse privée"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles deux techniques sont proposées pour corriger un problème d’accessibilité du next hop ?",
+    "choices": [
+      "Annoncer les liens de peering via un IGP ou les annoncer dans BGP",
+      "Désactiver iBGP ou changer l’ASN",
+      "Utiliser STP ou HSRP",
+      "Supprimer la route statique ou redémarrer les voisins"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle autre technique permet d’assurer le contrôle de next-hop sans annoncer les réseaux de peering ?",
+    "choices": [
+      "Modifier l’adresse next-hop avec next-hop-self",
+      "Utiliser access-class",
+      "Changer le router ID",
+      "Utiliser route-reflector-client"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait la fonctionnalité next-hop-self ?",
+    "choices": [
+      "Elle modifie le next hop des préfixes BGP externes pour mettre l’adresse IP source de la session BGP",
+      "Elle change le router ID du voisin",
+      "Elle supprime AS_PATH",
+      "Elle convertit une session eBGP en iBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande configure next-hop-self ?",
+    "choices": [
+      "neighbor ip-address next-hop-self [all]",
+      "neighbor ip-address set-next-hop",
+      "bgp next-hop self neighbor",
+      "neighbor ip-address next-hop update"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le mot-clé optionnel 'all' avec next-hop-self sous IOS ?",
+    "choices": [
+      "Il modifie aussi le next-hop pour les préfixes iBGP",
+      "Il active toutes les address families",
+      "Il ajoute tous les ASN à l’AS_PATH",
+      "Il désactive la vérification de validité"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel problème principal mène aux difficultés de scalabilité d’iBGP ?",
+    "choices": [
+      "L’impossibilité d’annoncer un préfixe appris d’un pair iBGP à un autre pair iBGP",
+      "Le port TCP 179 trop limité",
+      "L’absence de MED",
+      "Le manque de support IPv4"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce qu’un route reflector (RR) ?",
+    "choices": [
+      "Un routeur iBGP configuré pour refléter des routes à d’autres pairs iBGP",
+      "Un routeur eBGP avec TTL 1",
+      "Un routeur qui remplace la Loc-RIB",
+      "Un mécanisme de sécurité MD5"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment s’appelle le routeur qui reçoit des routes reflétées par un RR ?",
+    "choices": [
+      "Un route reflector client",
+      "Un confederation peer",
+      "Un next-hop peer",
+      "Un edge reflector"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Selon la règle 1 des route reflectors, que fait un RR lorsqu’il reçoit une NLRI d’un non-client RR ?",
+    "choices": [
+      "Il l’annonce à un client RR mais pas à un non-client RR",
+      "Il l’annonce à tout le monde",
+      "Il ne l’annonce à personne",
+      "Il l’annonce uniquement en eBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Selon la règle 2, que fait un RR lorsqu’il reçoit une NLRI d’un client RR ?",
+    "choices": [
+      "Il l’annonce aux clients RR et aux non-clients RR",
+      "Il l’annonce uniquement à eBGP",
+      "Il la rejette toujours",
+      "Il l’annonce uniquement au client d’origine"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Selon la règle 3, que fait un RR lorsqu’il reçoit une route d’un pair eBGP ?",
+    "choices": [
+      "Il l’annonce aux clients RR et aux non-clients RR",
+      "Il la garde localement seulement",
+      "Il ne l’annonce qu’aux clients",
+      "Il la transforme en route statique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande configure un voisin comme route reflector client ?",
+    "choices": [
+      "neighbor ip-address route-reflector-client",
+      "neighbor ip-address reflector enable",
+      "bgp route-reflector neighbor",
+      "route-reflector-client ip-address enable"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Sur quels routeurs configure-t-on route-reflector-client ?",
+    "choices": [
+      "Uniquement sur les route reflectors",
+      "Uniquement sur les clients",
+      "Sur tous les routeurs de l’AS",
+      "Seulement sur les pairs eBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels attributs spécifiques aux route reflectors ont été ajoutés pour éviter les boucles ?",
+    "choices": [
+      "ORIGINATOR_ID et CLUSTER_LIST",
+      "LOCAL_PREF et MED",
+      "AS_PATH et NEXT_HOP",
+      "RID et HOLDTIME"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que contient ORIGINATOR_ID ?",
+    "choices": [
+      "Le RID du routeur ayant injecté/annoncé la route dans l’AS",
+      "L’ASN du voisin eBGP",
+      "La loopback du RR",
+      "Le numéro de cluster local"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que doit faire un routeur s’il reçoit une NLRI avec son propre RID dans ORIGINATOR_ID ?",
+    "choices": [
+      "La rejeter",
+      "La préférer",
+      "L’annoncer à tous les voisins",
+      "L’installer seulement dans Adj-RIB-In"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment est géré l’attribut CLUSTER_LIST par un route reflector ?",
+    "choices": [
+      "Il y ajoute son cluster ID sans écraser la liste existante",
+      "Il le remplace entièrement",
+      "Il le vide avant annonce",
+      "Il le convertit en AS_PATH"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait un RR s’il reçoit une NLRI contenant déjà son propre cluster ID dans CLUSTER_LIST ?",
+    "choices": [
+      "Il la rejette",
+      "Il la préfère comme meilleur chemin",
+      "Il la renvoie au voisin",
+      "Il la transforme en route locale"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que sont les confédérations BGP ?",
+    "choices": [
+      "Une solution de scalabilité où plusieurs AS membres se combinent en un AS plus grand",
+      "Des sessions eBGP avec MD5 uniquement",
+      "Des groupes de route reflectors externes",
+      "Des tables BGP temporaires"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel RFC a introduit les confédérations BGP selon le document ?",
+    "choices": [
+      "RFC 3065",
+      "RFC 4271",
+      "RFC 1966",
+      "RFC 1918"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande définit l’identifiant de confédération ?",
+    "choices": [
+      "bgp confederation identifier as-number",
+      "bgp confed id as-number",
+      "confederation as-number",
+      "bgp identifier confed as-number"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande définit les AS membres avec lesquels un routeur va peerer dans une confédération ?",
+    "choices": [
+      "bgp confederation peers member-asn",
+      "bgp confederation member member-asn",
+      "neighbor confederation peer asn",
+      "bgp peer-group confed member-asn"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Avec quel ASN initialise-t-on le processus BGP sur un routeur membre d’une confédération ?",
+    "choices": [
+      "Avec le member ASN",
+      "Avec l’ASN externe public",
+      "Toujours avec 200",
+      "Avec le plus petit ASN de la confédération"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que voient les routeurs externes à la confédération ?",
+    "choices": [
+      "L’ASN de confédération, pas les ASN membres internes",
+      "Tous les ASN membres",
+      "Uniquement le router ID",
+      "Aucune information d’AS"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment s’appelle le sous-champ de AS_PATH utilisé dans les confédérations ?",
+    "choices": [
+      "AS_CONFED_SEQUENCE",
+      "AS_MEMBER_LIST",
+      "CONFED_PATH",
+      "SUB_AS_PATH"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment AS_CONFED_SEQUENCE apparaît-il dans AS_PATH ?",
+    "choices": [
+      "Entre parenthèses avant les ASN externes",
+      "Entre crochets à la fin de la route",
+      "Dans le champ MED",
+      "À la place de LOCAL_PREF"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "AS_CONFED_SEQUENCE est-il pris en compte pour choisir l’AS_PATH le plus court ?",
+    "choices": [
+      "Non",
+      "Oui, toujours",
+      "Oui, seulement en iBGP",
+      "Oui, seulement hors confédération"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Les route reflectors peuvent-ils être utilisés à l’intérieur d’un member AS d’une confédération ?",
+    "choices": [
+      "Oui",
+      "Non",
+      "Seulement avec eBGP",
+      "Seulement sans MED"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que devient l’attribut MED dans une confédération ?",
+    "choices": [
+      "Il est transitif entre les member AS mais ne quitte pas la confédération",
+      "Il est supprimé immédiatement",
+      "Il devient obligatoire sur Internet",
+      "Il remplace LOCAL_PREF"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que devient l’attribut LOCAL_PREF dans une confédération ?",
+    "choices": [
+      "Il est transitif entre les member AS mais ne quitte pas la confédération",
+      "Il est supprimé avant tout échange",
+      "Il est envoyé à Internet entier",
+      "Il se transforme en MED"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il pour le next-hop des routes externes à la confédération lorsqu’elles sont échangées entre member AS ?",
+    "choices": [
+      "Il ne change pas",
+      "Il est toujours remplacé par 0.0.0.0",
+      "Il devient le RID du routeur",
+      "Il est supprimé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que devient AS_CONFED_SEQUENCE lorsqu’une route est annoncée hors de la confédération ?",
+    "choices": [
+      "Il est supprimé de AS_PATH",
+      "Il est converti en LOCAL_PREF",
+      "Il est ajouté deux fois",
+      "Il devient visible comme ASN externe"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande affiche le contenu de la base BGP, éventuellement pour un réseau précis ou en détail ?",
+    "choices": [
+      "show bgp afi safi [network] [detailed]",
+      "show ip route bgp detailed",
+      "show bgp database full",
+      "show neighbors bgp table"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande affiche un résumé des tables BGP et des sessions de voisinage ?",
+    "choices": [
+      "show bgp afi safi summary",
+      "show ip bgp route",
+      "show bgp afi safi neighbor detail",
+      "show route bgp peer"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande affiche les paramètres BGP négociés avec un pair spécifique et le nombre de préfixes échangés ?",
+    "choices": [
+      "show bgp afi safi neighbors ip-address",
+      "show bgp afi safi summary",
+      "show ip route bgp",
+      "show bgp peer counters"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande affiche la table Adj-RIB-Out pour un voisin spécifique ?",
+    "choices": [
+      "show bgp afi safi neighbor ip-address advertised-routes",
+      "show bgp afi safi received-routes",
+      "show ip route advertised bgp",
+      "show bgp neighbor rib-out"
+    ],
+    "answer": 0
+  }
+]

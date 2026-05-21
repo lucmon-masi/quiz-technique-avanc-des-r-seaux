@@ -1,0 +1,752 @@
+[
+  {
+    "question": "Que signifie BGP dans le contexte des réseaux ?",
+    "choices": [
+      "Border Gateway Protocol",
+      "Bridge Gateway Protocol",
+      "Binary Gateway Process",
+      "Backbone Group Protocol"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de protocole est BGP ?",
+    "choices": [
+      "Un protocole de passerelle extérieure (EGP)",
+      "Un protocole de routage interne IGP uniquement",
+      "Un protocole de couche 2",
+      "Un protocole de redondance de premier saut"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert principalement BGP ?",
+    "choices": [
+      "À échanger des informations de routage entre routeurs de systèmes autonomes différents",
+      "À élire un root bridge",
+      "À sécuriser les ports VTY",
+      "À agréger des liens Ethernet"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce qu’un système autonome (AS) ?",
+    "choices": [
+      "Un ensemble de routeurs sous le contrôle d’une seule organisation",
+      "Un groupe de VLAN sur un switch",
+      "Une session TCP entre deux routeurs",
+      "Une adresse IP publique partagée"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À qui appartiennent généralement les AS selon le document ?",
+    "choices": [
+      "À des fournisseurs d’accès à Internet ou à de grandes organisations",
+      "Uniquement à des universités",
+      "Uniquement à des data centers Cisco",
+      "À des postes clients individuels"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que doit obtenir une organisation qui nécessite une connectivité à Internet ?",
+    "choices": [
+      "Un numéro de système autonome (ASN)",
+      "Un identifiant VLAN natif",
+      "Une adresse MAC virtuelle",
+      "Un routeur iBGP obligatoire"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est l’intervalle des ASN 16 bits publics mentionné dans le document ?",
+    "choices": [
+      "De 1 à 65 534",
+      "De 0 à 65 535",
+      "De 1 à 65 535",
+      "De 1024 à 65535"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est l’intervalle des ASN 32 bits publics mentionné dans le document ?",
+    "choices": [
+      "De 131 072 à 4 294 967 294",
+      "De 65 536 à 4 294 967 295",
+      "De 1 à 4 294 967 294",
+      "De 131 072 à 4 200 000 000"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel bloc d’ASN privés 16 bits est réservé à un usage privé ?",
+    "choices": [
+      "64 512 à 65 535",
+      "1 à 1024",
+      "65 536 à 131 071",
+      "10 000 à 20 000"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel bloc d’ASN privés 32 bits est réservé à un usage privé ?",
+    "choices": [
+      "4 200 000 000 à 4 294 967 294",
+      "131 072 à 4 200 000 000",
+      "64 512 à 65 535",
+      "2 000 000 000 à 4 000 000 000"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle règle importante s’applique aux ASN privés ?",
+    "choices": [
+      "Ils ne doivent jamais être échangés publiquement sur Internet",
+      "Ils doivent toujours être annoncés à tous les voisins eBGP",
+      "Ils remplacent les ASN publics sur Internet",
+      "Ils sont obligatoires en iBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel risque est mentionné si une organisation utilise l’ASN d’une autre sans autorisation ?",
+    "choices": [
+      "Une perte de trafic et du chaos sur Internet",
+      "Une désactivation automatique de TCP",
+      "La suppression des routes statiques",
+      "La fermeture des ports VTY"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce qu’une session BGP ?",
+    "choices": [
+      "Une adjacence établie entre deux routeurs BGP",
+      "Une interface logique EtherChannel",
+      "Une session SSH sur un routeur",
+      "Une route par défaut injectée dans un AS"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce que iBGP ?",
+    "choices": [
+      "Une session BGP établie avec un routeur dans le même AS ou la même confédération",
+      "Une session BGP vers un AS différent",
+      "Une session BGP utilisant uniquement IPv6",
+      "Une session BGP sans TCP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce que eBGP ?",
+    "choices": [
+      "Une session BGP établie avec un routeur situé dans un AS différent",
+      "Une session BGP interne au même AS",
+      "Une session BGP réservée aux confédérations",
+      "Une session de management sur port 22"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "L’utilisation d’iBGP est-elle une condition préalable à l’utilisation d’eBGP ?",
+    "choices": [
+      "Non",
+      "Oui, toujours",
+      "Oui, uniquement en 32 bits ASN",
+      "Oui, sauf sur Cisco"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que peuvent choisir les systèmes autonomes pour connecter leurs routeurs en interne ?",
+    "choices": [
+      "Parmi différents protocoles internes",
+      "Uniquement BGP",
+      "Uniquement des routes statiques",
+      "Uniquement STP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "BGP utilise-t-il une simple métrique pour choisir une route ?",
+    "choices": [
+      "Non, il utilise des Path Attributes",
+      "Oui, uniquement le nombre de sauts",
+      "Oui, uniquement la bande passante",
+      "Oui, uniquement le coût OSPF"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie PA dans le contexte BGP ?",
+    "choices": [
+      "Path Attributes",
+      "Primary Adjacency",
+      "Protocol Address",
+      "Packet Announcement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel avantage principal offrent les Path Attributes ?",
+    "choices": [
+      "Une granularité fine et un contrôle total sur les politiques de routage",
+      "Une configuration automatique des voisins",
+      "Une suppression totale des boucles par STP",
+      "Un chiffrement natif des sessions BGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que sont les attributs 'well-known mandatory' ?",
+    "choices": [
+      "Des informations indispensables que tous les routeurs BGP doivent comprendre et inclure",
+      "Des informations optionnelles non transmises",
+      "Des informations locales propres à Cisco",
+      "Des attributs utilisés uniquement en iBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel attribut est donné comme exemple de 'well-known mandatory' ?",
+    "choices": [
+      "AS_PATH",
+      "MED",
+      "COMMUNITY",
+      "LOCAL_PREF"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que représente AS_PATH ?",
+    "choices": [
+      "La liste des numéros d’AS traversés par une route",
+      "La liste des interfaces du routeur",
+      "Le chemin physique des câbles",
+      "La liste des VLANs d’un réseau"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que sont les attributs 'well-known discretionary' ?",
+    "choices": [
+      "Des attributs compris par tous les routeurs BGP mais non obligatoires",
+      "Des attributs obligatoires pour tous les voisins",
+      "Des attributs non compris par les routeurs",
+      "Des attributs locaux jamais transmis"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel attribut est donné comme exemple de 'well-known discretionary' ?",
+    "choices": [
+      "LOCAL_PREF",
+      "MED",
+      "AS_PATH",
+      "NEXT_HOP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert LOCAL_PREF selon le document ?",
+    "choices": [
+      "À choisir le meilleur chemin pour sortir de l’AS vers un autre réseau",
+      "À découvrir automatiquement les voisins BGP",
+      "À sécuriser la session TCP",
+      "À annoncer l’adresse IP du routeur"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que sont les attributs 'optional transitive' ?",
+    "choices": [
+      "Des attributs optionnels transmis même s’ils ne sont pas compris",
+      "Des attributs obligatoires et locaux",
+      "Des attributs supprimés à chaque saut",
+      "Des attributs réservés à iBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel attribut est donné comme exemple de 'optional transitive' ?",
+    "choices": [
+      "COMMUNITY",
+      "MED",
+      "LOCAL_PREF",
+      "AS_PATH"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Sous quelle forme est présenté l’attribut COMMUNITY dans le document ?",
+    "choices": [
+      "Sous la forme ASN:XXX",
+      "Sous la forme IP:PORT",
+      "Sous la forme VLAN:MAC",
+      "Sous la forme AS_PATH:MED"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que sont les attributs 'optional non-transitive' ?",
+    "choices": [
+      "Des attributs optionnels non transmis s’ils ne sont pas compris",
+      "Des attributs obligatoires pour tous les routeurs",
+      "Des attributs réservés à TCP",
+      "Des attributs utilisés uniquement pour OPEN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel attribut est donné comme exemple de 'optional non-transitive' ?",
+    "choices": [
+      "MED",
+      "COMMUNITY",
+      "AS_PATH",
+      "LOCAL_PREF"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert MED selon le document ?",
+    "choices": [
+      "À être utilisé entre deux AS voisins directs",
+      "À identifier un routeur dans un même AS",
+      "À créer la session TCP initiale",
+      "À remplacer le Hold Timer"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi MED n’a-t-il pas d’intérêt pour le reste d’Internet selon le document ?",
+    "choices": [
+      "Parce qu’il est utilisé seulement entre AS voisins directs",
+      "Parce qu’il est réservé aux réseaux privés",
+      "Parce qu’il n’est pas transmis via TCP",
+      "Parce qu’il n’existe qu’en IPv6"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "BGP utilise-t-il des paquets Hello pour découvrir automatiquement ses voisins ?",
+    "choices": [
+      "Non",
+      "Oui, comme OSPF",
+      "Oui, uniquement en iBGP",
+      "Oui, uniquement en eBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment les adjacences BGP entre AS doivent-elles être configurées ?",
+    "choices": [
+      "Manuellement",
+      "Automatiquement par broadcast",
+      "Par DHCP",
+      "Par STP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment les voisins BGP sont-ils définis ?",
+    "choices": [
+      "Par leur adresse IP",
+      "Par leur adresse MAC",
+      "Par leur numéro de VLAN",
+      "Par leur nom DNS uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel protocole de transport et quel port utilise BGP ?",
+    "choices": [
+      "TCP port 179",
+      "UDP port 179",
+      "TCP port 443",
+      "UDP port 520"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "BGP peut fonctionner :",
+    "choices": [
+      "En connexion directe ou en multi-hop",
+      "Uniquement en connexion directe",
+      "Uniquement à travers des tunnels GRE",
+      "Uniquement en IPv6"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle condition est nécessaire pour une session BGP multi-hop ?",
+    "choices": [
+      "Le routeur doit déjà connaître un chemin vers le voisin via sa RIB",
+      "Le voisin doit être dans le même VLAN",
+      "Le voisin doit être connecté sur un port trunk",
+      "Le protocole STP doit être désactivé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le premier message BGP envoyé après l’établissement de la session TCP ?",
+    "choices": [
+      "OPEN",
+      "UPDATE",
+      "NOTIFICATION",
+      "KEEPALIVE"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel message démarre la relation de voisinage BGP ?",
+    "choices": [
+      "OPEN",
+      "UPDATE",
+      "KEEPALIVE",
+      "NOTIFICATION"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel élément fait partie du message OPEN ?",
+    "choices": [
+      "La version BGP, l’ID du routeur, l’ASN local et le Hold Timer",
+      "La table ARP complète",
+      "Le masque wildcard",
+      "Le coût OSPF"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert le message KEEPALIVE ?",
+    "choices": [
+      "À maintenir la session BGP active",
+      "À annoncer de nouvelles routes",
+      "À signaler une erreur",
+      "À ouvrir la connexion TCP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est généralement l’intervalle entre deux KEEPALIVE ?",
+    "choices": [
+      "Un tiers du Hold Down Timer Max",
+      "La moitié du ConnectRetry",
+      "Égal au Hold Timer",
+      "Toujours 10 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quand une session BGP est-elle fermée selon le document ?",
+    "choices": [
+      "Si aucun KEEPALIVE ou UPDATE n’est reçu avant l’expiration du Hold Timer",
+      "Si aucun OPEN n’est reçu pendant 3 secondes",
+      "Si aucun MED n’est reçu",
+      "Si l’AS_PATH contient plus de 3 AS"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles sont les valeurs Cisco par défaut mentionnées pour BGP ?",
+    "choices": [
+      "Hold Timer 180 secondes et Keepalive 60 secondes",
+      "Hold Timer 60 secondes et Keepalive 180 secondes",
+      "Hold Timer 90 secondes et Keepalive 30 secondes",
+      "Hold Timer 30 secondes et Keepalive 10 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert le message UPDATE ?",
+    "choices": [
+      "À annoncer ou retirer des routes",
+      "À démarrer la session TCP",
+      "À confirmer une erreur",
+      "À réinitialiser le voisin"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que contient le message UPDATE ?",
+    "choices": [
+      "Les attributs BGP",
+      "Les identifiants VLAN",
+      "Le root bridge ID",
+      "La table MAC"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel attribut est inclus lors de l’annonce d’une route dans un UPDATE ?",
+    "choices": [
+      "AS_PATH",
+      "MED uniquement",
+      "LOCAL_PREF uniquement",
+      "ConnectRetry"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait un routeur s’il voit son propre AS dans l’AS_PATH ?",
+    "choices": [
+      "Il rejette la route pour éviter une boucle",
+      "Il préfère cette route",
+      "Il la convertit en route statique",
+      "Il envoie immédiatement un KEEPALIVE"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert le message NOTIFICATION ?",
+    "choices": [
+      "À informer le voisin qu’il y a un problème",
+      "À maintenir la session active",
+      "À annoncer une nouvelle communauté",
+      "À élire le routeur maître"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il après l’envoi d’un message NOTIFICATION ?",
+    "choices": [
+      "La relation BGP et la session TCP sont arrêtées et le routeur repasse en Idle",
+      "Le voisin envoie automatiquement un OPEN",
+      "La session passe en Established",
+      "Le routeur recalcule STP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est l’état initial d’une session BGP ?",
+    "choices": [
+      "Idle",
+      "Connect",
+      "OpenSent",
+      "Established"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le routeur à l’état Idle ?",
+    "choices": [
+      "Il tente d’initier la connexion TCP et écoute les tentatives entrantes",
+      "Il échange des routes UPDATE",
+      "Il envoie uniquement des NOTIFICATION",
+      "Il répond aux requêtes ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel temporisateur s’active en cas d’échec en état Idle ?",
+    "choices": [
+      "ConnectRetry",
+      "Dead Timer",
+      "Hello Timer",
+      "ARP Timer"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À combien commence le temporisateur ConnectRetry selon le document ?",
+    "choices": [
+      "60 secondes",
+      "30 secondes",
+      "180 secondes",
+      "10 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment évolue ConnectRetry à chaque nouvel échec ?",
+    "choices": [
+      "Il double",
+      "Il diminue de moitié",
+      "Il reste fixe",
+      "Il est remis à 10 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’état Connect, que fait BGP ?",
+    "choices": [
+      "Il initie la connexion TCP",
+      "Il envoie des UPDATE",
+      "Il ferme immédiatement la session",
+      "Il attend uniquement un ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le port de destination en état Connect ?",
+    "choices": [
+      "179",
+      "80",
+      "443",
+      "22"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il quand le 3-way handshake TCP est conclu en état Connect ?",
+    "choices": [
+      "Un message OPEN est envoyé et le routeur passe en OpenSent",
+      "Le routeur passe directement en Established",
+      "Le routeur envoie un NOTIFICATION",
+      "Le routeur passe en Active"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pendant l’état Connect, quel routeur gère la connexion selon le document ?",
+    "choices": [
+      "Celui avec l’adresse IP la plus élevée",
+      "Celui avec l’ASN le plus faible",
+      "Celui avec le plus petit Hold Timer",
+      "Celui qui envoie le premier UPDATE"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quand l’état Active est-il atteint ?",
+    "choices": [
+      "Quand la tentative de connexion initiale en Connect a échoué",
+      "Quand la session est pleinement opérationnelle",
+      "Quand le voisin envoie UPDATE",
+      "Quand le routeur change d’ASN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il en cas d’échec depuis l’état Active ?",
+    "choices": [
+      "Le routeur retombe en Idle",
+      "Le routeur passe en Established",
+      "Le routeur passe en OpenConfirm",
+      "Le routeur devient voisin iBGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il en cas de succès depuis l’état Active ?",
+    "choices": [
+      "Le routeur passe en OpenSent",
+      "Le routeur passe en Idle",
+      "Le routeur passe en ConnectRetry",
+      "Le routeur passe en Notification"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie l’état OpenSent ?",
+    "choices": [
+      "Le routeur a envoyé un message OPEN",
+      "Le routeur attend seulement un TCP SYN",
+      "Le routeur a reçu un UPDATE",
+      "Le routeur a fermé la session"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles informations sont contenues dans le message OPEN envoyé en OpenSent ?",
+    "choices": [
+      "La version BGP, l’ID du routeur, le numéro d’AS et le Hold Timer",
+      "Le coût STP et la MAC virtuelle",
+      "Le VLAN natif et le root bridge",
+      "Le wildcard mask et la passerelle"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il à la réception d’un OPEN correct du voisin ?",
+    "choices": [
+      "Un KEEPALIVE est envoyé et BGP passe à OpenConfirm",
+      "Une NOTIFICATION est toujours envoyée",
+      "Le routeur repasse en Idle",
+      "La session TCP est fermée"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le routeur en état OpenConfirm ?",
+    "choices": [
+      "Il attend le KEEPALIVE du voisin pour confirmer que tout est OK",
+      "Il envoie des UPDATE de façon continue",
+      "Il tente une nouvelle connexion TCP",
+      "Il supprime les routes apprises"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Vers quel état passe-t-on après OpenConfirm si tout va bien ?",
+    "choices": [
+      "Established",
+      "Idle",
+      "Active",
+      "Connect"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie l’état Established ?",
+    "choices": [
+      "La session BGP est établie et les routes peuvent être échangées",
+      "Le routeur tente encore la connexion TCP",
+      "Le routeur attend son premier OPEN",
+      "Le voisin n’est plus joignable"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels messages peuvent être échangés en état Established ?",
+    "choices": [
+      "UPDATE et KEEPALIVE",
+      "OPEN uniquement",
+      "NOTIFICATION uniquement",
+      "ARP et ICMP uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande Cisco est mentionnée pour afficher les sessions TCP actives liées à BGP ?",
+    "choices": [
+      "show tcp brief",
+      "show bgp all",
+      "show ip neighbor",
+      "show interface brief tcp"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple mentionné, quel port source TCP est utilisé sur R1 pour la session BGP affichée ?",
+    "choices": [
+      "59884",
+      "179",
+      "22",
+      "443"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple mentionné, quel port de destination TCP est utilisé sur R1 pour joindre le voisin BGP ?",
+    "choices": [
+      "179",
+      "59884",
+      "60",
+      "180"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels outils de cartographie BGP sont cités dans le document ?",
+    "choices": [
+      "bgp.tools, bgp.he.net et stat.ripe.net",
+      "whois.net, traceroute.org et ripe.bgp",
+      "cisco.net, juniper.he.net et aspath.tools",
+      "routeview.io, ospf.tools et tcp179.net"
+    ],
+    "answer": 0
+  }
+]

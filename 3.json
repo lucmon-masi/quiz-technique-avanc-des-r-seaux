@@ -1,0 +1,682 @@
+[
+  {
+    "question": "Qu’est-ce qu’une ACL dans le contexte réseau ?",
+    "choices": [
+      "Une série de commandes qui déterminent si un routeur achemine ou abandonne des paquets",
+      "Un protocole de routage dynamique",
+      "Un mécanisme de chiffrement des trames Ethernet",
+      "Une table de commutation MAC"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Par défaut, combien d’ACL sont configurées sur un routeur ?",
+    "choices": [
+      "Aucune",
+      "Une ACL standard",
+      "Une ACL étendue",
+      "Deux ACL, une entrante et une sortante"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment s’appellent les déclarations séquentielles d’autorisation ou de refus dans une ACL ?",
+    "choices": [
+      "ACE",
+      "ARP",
+      "BID",
+      "LSA"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans quel ordre un routeur compare-t-il un paquet aux ACE d’une ACL ?",
+    "choices": [
+      "Dans l’ordre séquentiel, du haut vers le bas",
+      "Dans l’ordre inverse, du bas vers le haut",
+      "Au hasard",
+      "Par priorité de protocole"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le filtrage de paquets ?",
+    "choices": [
+      "Il contrôle l’accès à un réseau en analysant et en transmettant ou rejetant les paquets selon des critères",
+      "Il chiffre les paquets IP",
+      "Il augmente automatiquement la bande passante",
+      "Il remplace le routage inter-VLAN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quelles couches le filtrage de paquets peut-il se produire selon le document ?",
+    "choices": [
+      "Couche 3 ou couche 4",
+      "Couche 1 uniquement",
+      "Couche 2 uniquement",
+      "Couche 7 uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que filtrent les ACL standard ?",
+    "choices": [
+      "Uniquement l’adresse IPv4 source",
+      "L’adresse IPv4 source et destination",
+      "Les ports TCP/UDP uniquement",
+      "Les adresses MAC"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que peuvent filtrer les ACL étendues ?",
+    "choices": [
+      "Adresse source, adresse destination, protocole, ports TCP/UDP et autres informations",
+      "Uniquement l’adresse source",
+      "Uniquement les VLANs",
+      "Uniquement les adresses MAC"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Une ACL entrante filtre les paquets :",
+    "choices": [
+      "Avant qu’ils ne soient acheminés vers l’interface sortante",
+      "Après le routage uniquement",
+      "Uniquement après traduction NAT",
+      "Uniquement à la sortie des ports VTY"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi une ACL entrante est-elle souvent efficace ?",
+    "choices": [
+      "Parce qu’elle réduit la charge de routage si le paquet est rejeté tôt",
+      "Parce qu’elle accélère STP",
+      "Parce qu’elle remplace le pare-feu",
+      "Parce qu’elle évite l’utilisation des VLANs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Une ACL sortante filtre les paquets :",
+    "choices": [
+      "Après qu’ils ont été routés, juste avant de quitter l’interface de sortie",
+      "Avant qu’ils entrent dans le routeur",
+      "Avant le calcul de la route",
+      "Avant la résolution ARP sur le poste client"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans quel cas les ACL sortantes sont-elles particulièrement efficaces ?",
+    "choices": [
+      "Quand un même filtre doit être appliqué à des paquets issus de plusieurs interfaces d’entrée vers une même sortie",
+      "Quand on veut bloquer un seul hôte source sur toutes les destinations",
+      "Quand on configure uniquement IPv6",
+      "Quand on veut filtrer les trames STP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pour une ACL IPv4 standard entrante, quelle information le routeur extrait-il d’abord du paquet ?",
+    "choices": [
+      "L’adresse IP source",
+      "L’adresse IP destination",
+      "Le port TCP destination",
+      "L’adresse MAC source"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il dès qu’une correspondance est trouvée dans une ACL ?",
+    "choices": [
+      "L’action permit ou deny est exécutée et les ACE restantes ne sont plus analysées",
+      "Le routeur continue à comparer toutes les ACE",
+      "Le paquet est toujours accepté",
+      "Le paquet est toujours mis en file d’attente"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il si un paquet ne correspond à aucune ACE de l’ACL ?",
+    "choices": [
+      "Il est refusé à cause du deny implicite",
+      "Il est accepté par défaut",
+      "Il est renvoyé à l’expéditeur",
+      "Il est stocké dans la table ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle règle implicite existe toujours à la fin d’une ACL ?",
+    "choices": [
+      "Un deny implicite",
+      "Un permit implicite",
+      "Un shutdown implicite",
+      "Un redirect implicite"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi une ACL doit-elle contenir au moins une instruction permit ?",
+    "choices": [
+      "Sinon tout le trafic sera refusé par le deny implicite",
+      "Sinon l’interface passe down",
+      "Sinon le routage dynamique s’arrête",
+      "Sinon le VLAN natif change"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’est-ce qu’un wildcard mask ?",
+    "choices": [
+      "Un masque générique 32 bits utilisé par les ACE IPv4 pour déterminer quels bits examiner",
+      "Un masque de sous-réseau inversé utilisé uniquement en NAT",
+      "Une adresse IP virtuelle",
+      "Un masque utilisé uniquement pour IPv6"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans un wildcard mask, que signifie un bit à 0 ?",
+    "choices": [
+      "Le bit de l’adresse doit correspondre exactement",
+      "Le bit de l’adresse est ignoré",
+      "Le paquet est refusé",
+      "Le paquet est autorisé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans un wildcard mask, que signifie un bit à 1 ?",
+    "choices": [
+      "La valeur du bit de l’adresse est ignorée",
+      "La valeur du bit doit correspondre",
+      "Le paquet doit être refusé",
+      "Le port TCP doit être vérifié"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel wildcard mask permet de faire correspondre un seul hôte ?",
+    "choices": [
+      "0.0.0.0",
+      "255.255.255.255",
+      "0.0.0.255",
+      "255.255.255.0"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel wildcard mask correspond à un sous-réseau 192.168.1.0/24 dans l’exemple ?",
+    "choices": [
+      "0.0.0.255",
+      "255.255.255.0",
+      "0.0.255.255",
+      "255.255.0.0"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel wildcard mask est donné pour la plage d’adresses 192.168.16.0 ?",
+    "choices": [
+      "0.0.15.255",
+      "0.0.0.255",
+      "255.255.15.0",
+      "0.15.255.255"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment peut-on calculer un wildcard mask à partir d’un masque de sous-réseau ?",
+    "choices": [
+      "En soustrayant le masque de sous-réseau de 255.255.255.255",
+      "En additionnant le masque au réseau",
+      "En divisant le masque par 2",
+      "En inversant uniquement le dernier octet"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que remplace le mot-clé 'host' dans une ACL ?",
+    "choices": [
+      "Le wildcard mask 0.0.0.0",
+      "Le wildcard mask 255.255.255.255",
+      "L’adresse de destination",
+      "Le port TCP 0"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que remplace le mot-clé 'any' dans une ACL ?",
+    "choices": [
+      "Le wildcard mask 255.255.255.255",
+      "Le wildcard mask 0.0.0.0",
+      "Le mot-clé host",
+      "Le protocole IP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Combien d’ACL peuvent en général être appliquées sur une interface de routeur selon le document ?",
+    "choices": [
+      "Jusqu’à quatre",
+      "Une seule",
+      "Deux maximum",
+      "Huit maximum"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles ACL peuvent typiquement être appliquées sur une interface ?",
+    "choices": [
+      "IPv4 entrante, IPv4 sortante, IPv6 entrante et IPv6 sortante",
+      "Deux ACL standard seulement",
+      "Une ACL par VLAN uniquement",
+      "Une ACL TCP et une ACL UDP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle différence principale existe entre ACL standard et ACL étendues ?",
+    "choices": [
+      "Les standard filtrent sur la source seulement, les étendues filtrent sur davantage de critères",
+      "Les standard sont pour IPv6 et les étendues pour IPv4",
+      "Les standard fonctionnent en couche 2 et les étendues en couche 1",
+      "Les standard sont nommées, les étendues sont uniquement numérotées"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles plages de numéros correspondent aux ACL standard ?",
+    "choices": [
+      "1 à 99 et 1300 à 1999",
+      "100 à 199 et 2000 à 2699",
+      "1 à 199 uniquement",
+      "2000 à 2999 uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles plages de numéros correspondent aux ACL étendues ?",
+    "choices": [
+      "100 à 199 et 2000 à 2699",
+      "1 à 99 et 1300 à 1999",
+      "1 à 50 et 1000 à 1099",
+      "300 à 399 uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle méthode est recommandée pour créer des ACL ?",
+    "choices": [
+      "Utiliser des ACL nommées",
+      "Utiliser uniquement des ACL numérotées",
+      "Toujours utiliser VLAN 1",
+      "Toujours créer deux ACL identiques"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi les ACL nommées sont-elles préférables ?",
+    "choices": [
+      "Parce qu’elles décrivent mieux leur objectif",
+      "Parce qu’elles sont plus rapides à exécuter",
+      "Parce qu’elles fonctionnent sans ACE",
+      "Parce qu’elles remplacent les wildcard masks"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Où faut-il placer une ACL étendue de préférence ?",
+    "choices": [
+      "Le plus près possible de la source du trafic à filtrer",
+      "Le plus près possible de la destination",
+      "Uniquement sur les interfaces sortantes",
+      "Uniquement sur les ports VTY"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi place-t-on généralement une ACL étendue près de la source ?",
+    "choices": [
+      "Pour bloquer le trafic indésirable avant qu’il ne traverse inutilement le réseau",
+      "Pour accélérer les paquets autorisés uniquement",
+      "Pour éviter d’utiliser les ports TCP/UDP",
+      "Pour permettre à STP de recalculer plus vite"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Où faut-il placer une ACL standard de préférence ?",
+    "choices": [
+      "Le plus près possible de la destination",
+      "Toujours à la source",
+      "Sur le root bridge",
+      "Uniquement sur les trunks"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi une ACL standard placée à la source peut-elle poser problème ?",
+    "choices": [
+      "Parce qu’elle filtre uniquement selon l’adresse source, quelle que soit la destination",
+      "Parce qu’elle ne supporte pas IPv4",
+      "Parce qu’elle ne peut être qu’entrante",
+      "Parce qu’elle désactive le routage"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple du document, pourquoi ne faut-il pas appliquer l’ACL standard en entrée sur R3 S0/1/1 ?",
+    "choices": [
+      "Parce qu’elle bloquerait aussi du trafic .10 vers 192.168.31.0/24",
+      "Parce que l’interface ne supporte pas les ACL",
+      "Parce que les ACL standards sont interdites en entrée",
+      "Parce que R3 ne supporte que les ACL IPv6"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans cet exemple, quelle est la meilleure interface pour appliquer l’ACL standard ?",
+    "choices": [
+      "R3 G0/0 en sortie",
+      "R3 S0/1/1 en entrée",
+      "R1 G0/0 en entrée",
+      "R2 S0/0/0 en sortie"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple d’ACL étendue, pourquoi ne pas placer l’ACL sur R3 ?",
+    "choices": [
+      "Parce que l’administrateur ne contrôle pas R3 et que le trafic indésirable traverserait inutilement le réseau",
+      "Parce que R3 ne supporte pas les ACL étendues",
+      "Parce que les ACL étendues doivent toujours être sur R2",
+      "Parce que R3 ne peut filtrer que Telnet"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple, quelle interface sur R1 est la meilleure pour appliquer l’ACL étendue ?",
+    "choices": [
+      "G0/0/1 en entrée",
+      "S0/1/0 en sortie",
+      "Loopback0 en entrée",
+      "G0/0/0 en sortie"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi l’application de l’ACL étendue sur R1 G0/0/1 en entrée est-elle la meilleure solution ?",
+    "choices": [
+      "Parce que seuls les paquets du réseau 192.168.11.0/24 seront soumis au traitement ACL",
+      "Parce qu’elle permet de filtrer aussi tout le trafic de 192.168.10.0/24",
+      "Parce qu’elle empêche le routage inter-VLAN",
+      "Parce qu’elle remplace les ACL standards"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment sont créées les ACL IPv4 standard numérotées ?",
+    "choices": [
+      "Avec une syntaxe de type access-list <numéro> ...",
+      "Avec ip access-list extended uniquement",
+      "Avec line vty access-class",
+      "Avec access-vlan-list"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment sont créées les ACL IPv4 standard nommées ?",
+    "choices": [
+      "Avec une syntaxe de type ip access-list standard <nom>",
+      "Avec access-list 100 <nom>",
+      "Avec ip named-list standard",
+      "Avec host any permit"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que faut-il faire si une ACL a été entrée de manière incorrecte selon la méthode simple ?",
+    "choices": [
+      "La supprimer puis la recréer correctement",
+      "Redémarrer le routeur",
+      "Supprimer l’interface",
+      "Changer l’adresse IP du routeur"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande permet de corriger une ACL en modifiant une ACE dans le mode adapté ?",
+    "choices": [
+      "ip access-list standard",
+      "show access-lists",
+      "clear access-list counters",
+      "access-class"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande permet de vérifier le contenu d’une ACL ?",
+    "choices": [
+      "show access-lists",
+      "show ip route",
+      "show spanning-tree",
+      "show interfaces trunk"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi une nouvelle ACE ajoutée à la fin peut-elle être inefficace ?",
+    "choices": [
+      "Parce qu’une ACE précédente plus générale peut déjà autoriser ce trafic avant",
+      "Parce que les nouvelles ACE sont ignorées automatiquement",
+      "Parce qu’une ACL ne peut contenir que deux ACE",
+      "Parce que les ACE de deny doivent toujours être en dernier"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment résoudre le problème d’un hôte à bloquer alors qu’une ACE permit plus générale existe déjà ?",
+    "choices": [
+      "Insérer la nouvelle ACE à la bonne position, avant l’ACE permit générale",
+      "Supprimer tout le réseau",
+      "Désactiver le deny implicite",
+      "Créer une deuxième ACL sur la même direction IPv4"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que permet la commande show access-lists en plus de l’affichage des ACE ?",
+    "choices": [
+      "Afficher les statistiques de correspondance des ACL",
+      "Afficher la table ARP",
+      "Afficher les routes OSPF",
+      "Afficher les trunks actifs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi les statistiques du deny implicite ne sont-elles pas affichées par défaut ?",
+    "choices": [
+      "Parce qu’il est implicite et non visible dans la configuration",
+      "Parce qu’il est désactivé par défaut",
+      "Parce qu’il ne fonctionne qu’en IPv6",
+      "Parce qu’il est remplacé par permit any"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment obtenir des statistiques pour le deny final ?",
+    "choices": [
+      "En ajoutant manuellement un deny any à la fin de l’ACL",
+      "En redémarrant l’interface",
+      "En supprimant toutes les ACE permit",
+      "En activant STP debug"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande permet d’effacer les statistiques d’une ACL ?",
+    "choices": [
+      "clear access-list counters",
+      "clear ip route",
+      "reset acl stats",
+      "erase access-lists"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert la commande access-class sur les lignes VTY ?",
+    "choices": [
+      "À sécuriser l’accès administratif à un équipement via les lignes vty",
+      "À activer le routage dynamique",
+      "À agréger des liens EtherChannel",
+      "À configurer le VLAN natif"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle direction est la plus couramment utilisée avec access-class sur les lignes VTY ?",
+    "choices": [
+      "in",
+      "out",
+      "both",
+      "none"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que filtre l’option 'out' avec access-class sur les lignes VTY ?",
+    "choices": [
+      "Le trafic VTY sortant, et elle est rarement utilisée",
+      "Le trafic entrant HTTP",
+      "Le trafic SSH uniquement",
+      "Les requêtes ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Peut-on appliquer des ACL numérotées ou nommées aux lignes VTY ?",
+    "choices": [
+      "Oui, les deux sont possibles",
+      "Seulement les ACL numérotées",
+      "Seulement les ACL nommées",
+      "Aucune ACL n’est possible sur les lignes VTY"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi faut-il appliquer des restrictions cohérentes sur toutes les lignes VTY ?",
+    "choices": [
+      "Parce qu’un utilisateur peut tenter de se connecter à n’importe laquelle",
+      "Parce qu’une seule ligne VTY est active à la fois",
+      "Parce que les lignes VTY partagent une seule adresse MAC",
+      "Parce qu’IPv6 ne fonctionne que sur VTY 0"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple du document, quel poste est seul autorisé à Telnet/SSH vers R1 ?",
+    "choices": [
+      "PC1",
+      "PC2",
+      "Le serveur DNS",
+      "Tous les hôtes du VLAN 1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi les ACL étendues sont-elles plus répandues que les ACL standard ?",
+    "choices": [
+      "Parce qu’elles offrent un contrôle plus fin",
+      "Parce qu’elles sont plus simples à lire uniquement",
+      "Parce qu’elles ne nécessitent pas de wildcard mask",
+      "Parce qu’elles remplacent les ACL VTY"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels éléments peuvent filtrer les ACL étendues ?",
+    "choices": [
+      "Adresse source, adresse destination, protocole et numéro de port",
+      "Uniquement l’adresse source",
+      "Uniquement le VLAN natif",
+      "Uniquement les adresses MAC et ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment crée-t-on une ACL étendue numérotée ?",
+    "choices": [
+      "Avec access-list <numéro>",
+      "Avec ip access-list standard <nom>",
+      "Avec access-class <numéro>",
+      "Avec line vty <numéro>"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment crée-t-on une ACL étendue nommée ?",
+    "choices": [
+      "Avec ip access-list extended <nom>",
+      "Avec ip access-list standard <nom>",
+      "Avec access-list <nom> extended",
+      "Avec named access-group"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle remarque est faite sur la configuration des ACL étendues numérotées ?",
+    "choices": [
+      "La procédure est similaire aux ACL standard, mais la syntaxe est plus complexe",
+      "Elles ne peuvent être qu’entrantes",
+      "Elles ne s’appliquent jamais à une interface",
+      "Elles n’acceptent pas les ports TCP/UDP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple du document, où l’ACL étendue 110 est-elle appliquée ?",
+    "choices": [
+      "En entrée sur l’interface R1 G0/0/0",
+      "En sortie sur R3 G0/0",
+      "En entrée sur les lignes VTY",
+      "En sortie sur S1 Fa0/1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple d’ACL étendues nommées, que permet l’ACL PERMIT-PC1 ?",
+    "choices": [
+      "L’accès TCP du PC1 vers Internet et refuse les autres hôtes",
+      "Le retour du trafic vers tous les clients",
+      "Le trafic ICMP uniquement",
+      "Le trafic OSPF du routeur"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que permet l’ACL REPLY-PC1 dans cet exemple ?",
+    "choices": [
+      "Le retour du trafic TCP vers PC1",
+      "L’accès FTP à tous les hôtes",
+      "Le trafic DNS depuis Internet vers tous les PC",
+      "Le trafic Telnet vers tous les routeurs"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels services sont explicitement autorisés pour PC1 dans l’exemple final ?",
+    "choices": [
+      "FTP, SSH, Telnet, DNS, HTTP et HTTPS",
+      "Uniquement SSH et HTTPS",
+      "Uniquement FTP et Telnet",
+      "Tous les protocoles IP sans restriction"
+    ],
+    "answer": 0
+  }
+]

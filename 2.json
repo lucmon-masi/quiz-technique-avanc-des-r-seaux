@@ -1,0 +1,792 @@
+[
+  {
+    "question": "Pourquoi ne peut-on pas simplement multiplier les liens physiques entre deux équipements pour augmenter la bande passante ?",
+    "choices": [
+      "Parce que STP bloquera les liens redondants pour éviter les boucles",
+      "Parce que les switches n’acceptent qu’un seul câble",
+      "Parce que les routeurs interdisent les liens parallèles",
+      "Parce que VLAN 1 bloque automatiquement les ports"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle technologie est utilisée pour agréger plusieurs liens Ethernet physiques en un seul lien logique ?",
+    "choices": [
+      "EtherChannel",
+      "RSTP",
+      "HSRP",
+      "GLBP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment est vu un EtherChannel par STP ?",
+    "choices": [
+      "Comme un seul lien logique",
+      "Comme plusieurs liens séparés",
+      "Comme un VLAN spécial",
+      "Comme une interface loopback"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel avantage n’est PAS cité pour EtherChannel dans le document ?",
+    "choices": [
+      "Chiffrement natif des trames",
+      "Tolérance aux pannes",
+      "Partage de charge",
+      "Bande passante accrue"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "EtherChannel est utilisé entre quels types d’équipements selon le document ?",
+    "choices": [
+      "Switches, routeurs et serveurs",
+      "Uniquement entre routeurs",
+      "Uniquement entre hôtes",
+      "Uniquement entre firewalls"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Peut-on mélanger des interfaces Fast Ethernet et Gigabit Ethernet dans un même EtherChannel ?",
+    "choices": [
+      "Non, les types d’interfaces différentes ne peuvent pas être associés",
+      "Oui, sans aucune restriction",
+      "Oui, uniquement avec LACP",
+      "Oui, uniquement avec PAgP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Combien de ports Ethernet maximum peuvent composer un EtherChannel selon le document ?",
+    "choices": [
+      "8",
+      "4",
+      "12",
+      "16"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Si un côté de l’EtherChannel est configuré en trunk, que faut-il faire de l’autre côté ?",
+    "choices": [
+      "Le configurer aussi en trunk avec le même VLAN natif",
+      "Le configurer obligatoirement en access",
+      "Le laisser en mode auto",
+      "Le désactiver puis le réactiver"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Une configuration appliquée à l’interface logique Port-Channel affecte :",
+    "choices": [
+      "Toutes les interfaces physiques associées",
+      "Uniquement la première interface du groupe",
+      "Uniquement les ports trunk",
+      "Aucune interface physique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie PAgP ?",
+    "choices": [
+      "Port Aggregation Protocol",
+      "Port Access Group Protocol",
+      "Priority Aggregation Group Protocol",
+      "Packet Aggregation Gateway Protocol"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "PAgP est un protocole :",
+    "choices": [
+      "Propriétaire Cisco",
+      "Normalisé IEEE",
+      "Propriétaire Juniper",
+      "Open source Linux"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles caractéristiques doivent être identiques sur les ports d’un EtherChannel avec PAgP ?",
+    "choices": [
+      "La vitesse, le duplex et les VLAN",
+      "L’adresse IP et le masque",
+      "Le nom d’interface et la passerelle",
+      "Le protocole de routage et le TTL"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le rôle de PAgP dans la création d’un EtherChannel ?",
+    "choices": [
+      "Vérifier la cohérence de la configuration",
+      "Attribuer les adresses IP virtuelles",
+      "Élire un root bridge",
+      "Gérer la table ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quelle fréquence les paquets de vérification PAgP sont-ils envoyés ?",
+    "choices": [
+      "Toutes les 30 secondes",
+      "Toutes les 3 secondes",
+      "Toutes les 10 secondes",
+      "Toutes les 60 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le mode PAgP 'On' ?",
+    "choices": [
+      "Il force la création du canal sans négociation PAgP",
+      "Il démarre une négociation active PAgP",
+      "Il attend passivement des paquets PAgP",
+      "Il désactive l’interface"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le mode PAgP 'desirable' ?",
+    "choices": [
+      "Il initie activement la négociation en envoyant des paquets PAgP",
+      "Il attend passivement une négociation",
+      "Il désactive PAgP",
+      "Il met automatiquement le port en trunk"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le mode PAgP 'auto' ?",
+    "choices": [
+      "Il répond aux paquets PAgP reçus sans initier la négociation",
+      "Il force le canal sans vérification",
+      "Il initie la négociation de manière active",
+      "Il désactive le duplex"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il si les deux côtés sont en mode PAgP 'auto' ?",
+    "choices": [
+      "La négociation ne démarre jamais et l’EtherChannel ne se forme pas",
+      "L’EtherChannel se forme immédiatement",
+      "Un côté devient automatiquement desirable",
+      "STP convertit les ports en root ports"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il si un côté est en mode 'On' et l’autre côté négocie avec PAgP ?",
+    "choices": [
+      "Aucun EtherChannel ne se forme",
+      "L’EtherChannel se forme partiellement",
+      "PAgP bascule automatiquement en LACP",
+      "Le VLAN natif est réinitialisé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel inconvénient principal existe lorsque les deux côtés sont en mode 'On' ?",
+    "choices": [
+      "Il n’y a pas de vérification de cohérence ni de négociation",
+      "Le débit est automatiquement limité",
+      "Le canal ne peut plus être trunk",
+      "Le root bridge est supprimé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie LACP ?",
+    "choices": [
+      "Link Aggregation Control Protocol",
+      "Local Aggregation Channel Protocol",
+      "Link Access Control Port",
+      "Logical Aggregation Channel Process"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel standard IEEE récent définit LACP selon le document ?",
+    "choices": [
+      "IEEE 802.1AX",
+      "IEEE 802.1D",
+      "IEEE 802.3u",
+      "IEEE 802.11ax"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel ancien standard IEEE est aussi mentionné pour LACP ?",
+    "choices": [
+      "IEEE 802.3ad",
+      "IEEE 802.1Q",
+      "IEEE 802.3af",
+      "IEEE 802.1w"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel avantage majeur de LACP est cité par rapport à PAgP ?",
+    "choices": [
+      "C’est une norme IEEE adaptée aux environnements multifournisseurs",
+      "Il est exclusif à Cisco",
+      "Il ne nécessite aucune configuration",
+      "Il remplace complètement STP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le mode LACP 'On' ?",
+    "choices": [
+      "Il force l’établissement du canal sans paquets LACP",
+      "Il initie activement la négociation LACP",
+      "Il répond passivement aux paquets LACP",
+      "Il désactive le port-channel"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le mode LACP 'active' ?",
+    "choices": [
+      "Il initie activement la négociation en envoyant des paquets LACP",
+      "Il attend passivement des paquets LACP",
+      "Il force le canal sans négociation",
+      "Il désactive le trunk"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le mode LACP 'passive' ?",
+    "choices": [
+      "Il répond aux paquets LACP reçus sans initier la négociation",
+      "Il force l’EtherChannel immédiatement",
+      "Il active HSRP sur l’interface",
+      "Il bloque le port avec STP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle remarque est faite sur les modes LACP par rapport à PAgP ?",
+    "choices": [
+      "Les mêmes considérations que pour PAgP s’appliquent",
+      "Ils fonctionnent toujours, même passif/passif",
+      "LACP supprime la nécessité de cohérence de configuration",
+      "LACP autorise des vitesses différentes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Concernant la prise en charge EtherChannel, quelle règle est donnée ?",
+    "choices": [
+      "Toutes les interfaces doivent supporter EtherChannel, sans obligation d’être physiquement contiguës",
+      "Elles doivent être côte à côte physiquement",
+      "Elles doivent appartenir à des switches différents",
+      "Elles doivent être uniquement en Fast Ethernet"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle règle s’applique à la vitesse et au duplex dans un EtherChannel ?",
+    "choices": [
+      "Toutes les interfaces doivent avoir la même vitesse et le même duplex",
+      "Chaque port peut avoir son propre duplex",
+      "La vitesse n’a aucune importance",
+      "Seul le premier port doit être en full duplex"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle règle VLAN s’applique à toutes les interfaces d’un même EtherChannel ?",
+    "choices": [
+      "Elles doivent appartenir au même VLAN ou toutes être configurées en trunk",
+      "Elles doivent être sur des VLAN tous différents",
+      "Une moitié en access et une moitié en trunk",
+      "Le VLAN n’a aucune importance"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle contrainte s’applique à la plage de VLANs autorisés sur un EtherChannel trunk ?",
+    "choices": [
+      "La même plage de VLAN autorisés doit exister sur toutes les interfaces",
+      "Chaque interface peut avoir sa propre plage",
+      "Aucun VLAN ne doit être autorisé",
+      "Seul VLAN 1 est permis"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande est citée pour sélectionner plusieurs interfaces lors de la configuration d’un EtherChannel ?",
+    "choices": [
+      "interface range",
+      "port-channel range",
+      "channel interfaces",
+      "switchport multiple"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande permet de créer l’interface logique EtherChannel en LACP active ?",
+    "choices": [
+      "channel-group <id> mode active",
+      "lacp-group <id> enable",
+      "port-channel active <id>",
+      "etherchannel active <id>"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert la commande 'interface port-channel <id>' ?",
+    "choices": [
+      "À modifier les paramètres de l’interface logique Port-Channel",
+      "À activer HSRP sur un VLAN",
+      "À vérifier les MAC virtuelles GLBP",
+      "À configurer le root bridge"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple donné, comment est configuré l’EtherChannel LACP sur S1 ?",
+    "choices": [
+      "Comme une interface trunk avec des VLAN autorisés spécifiés",
+      "Comme une interface access VLAN 1 uniquement",
+      "Comme une interface loopback",
+      "Comme une interface HSRP virtuelle"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie FHRP ?",
+    "choices": [
+      "First Hop Redundancy Protocol",
+      "Fast Hop Routing Protocol",
+      "First Host Routing Process",
+      "Forwarding Hot Router Protocol"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi un protocole FHRP est-il nécessaire ?",
+    "choices": [
+      "Parce qu’un client ne peut avoir qu’une seule passerelle par défaut, sans passerelle secondaire",
+      "Parce que STP ne fonctionne plus avec des routeurs",
+      "Parce que les VLAN empêchent toute redondance",
+      "Parce que les clients doivent avoir plusieurs adresses IP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la solution apportée par les FHRP selon le document ?",
+    "choices": [
+      "Utiliser un routeur virtuel partagé entre plusieurs routeurs",
+      "Attribuer deux passerelles par défaut à chaque client",
+      "Remplacer les routeurs par des switches L2",
+      "Désactiver le routage dynamique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que partagent les routeurs dans une solution FHRP ?",
+    "choices": [
+      "Une adresse IP virtuelle et une adresse MAC virtuelle",
+      "Une même adresse IP physique",
+      "Le même câble réseau",
+      "Le même mot de passe console uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans une solution FHRP classique, combien de routeurs sont actifs à la fois pour la passerelle virtuelle ?",
+    "choices": [
+      "Un seul",
+      "Tous simultanément",
+      "Deux obligatoirement",
+      "Aucun"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que voient les clients dans une architecture FHRP ?",
+    "choices": [
+      "Un seul routeur virtuel comme passerelle par défaut",
+      "Deux routeurs physiques à configurer manuellement",
+      "Une passerelle différente par VLAN",
+      "Uniquement une adresse MAC, sans IP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie HSRP ?",
+    "choices": [
+      "Hot Standby Router Protocol",
+      "High Speed Router Process",
+      "Host Standby Redundancy Protocol",
+      "Hot Switching Redundancy Port"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "HSRP est un protocole FHRP :",
+    "choices": [
+      "Propriétaire Cisco",
+      "IEEE multifournisseur",
+      "Spécifique Linux",
+      "Basé sur STP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le fonctionnement général de HSRP ?",
+    "choices": [
+      "Un routeur actif et un autre en veille",
+      "Tous les routeurs sont actifs simultanément pour la même MAC",
+      "Aucun routeur n’est actif tant qu’un paquet ARP n’est pas reçu",
+      "Un switch devient routeur virtuel"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le rôle du routeur en veille (standby) dans HSRP ?",
+    "choices": [
+      "Surveiller l’état du groupe et reprendre le réacheminement si l’actif tombe",
+      "Distribuer les VLANs de management",
+      "Bloquer les paquets ICMP",
+      "Créer le port-channel"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel paramètre permet de déterminer le routeur actif en HSRP ?",
+    "choices": [
+      "La priorité HSRP",
+      "Le numéro de VLAN",
+      "Le coût STP",
+      "Le mode trunk"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la valeur par défaut de la priorité HSRP ?",
+    "choices": [
+      "100",
+      "1",
+      "255",
+      "150"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la plage de valeurs de priorité HSRP ?",
+    "choices": [
+      "De 0 à 255",
+      "De 1 à 100",
+      "De 0 à 1024",
+      "De 100 à 4096"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Si deux routeurs ont la même priorité HSRP, quel critère décide du routeur actif ?",
+    "choices": [
+      "L’adresse IPv4 la plus élevée",
+      "L’adresse MAC la plus basse",
+      "Le VLAN natif le plus faible",
+      "Le coût STP le plus faible"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande est donnée pour modifier la priorité HSRP d’une interface ?",
+    "choices": [
+      "standby priority <value>",
+      "hsrp set priority <value>",
+      "ip standby priority <value>",
+      "priority standby <value>"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que permet la préemption en HSRP ?",
+    "choices": [
+      "De forcer un nouveau processus de sélection quand un routeur de priorité plus haute revient",
+      "De désactiver la passerelle virtuelle",
+      "D’augmenter le nombre de MAC virtuelles",
+      "De remplacer LACP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande active la préemption sur une interface HSRP ?",
+    "choices": [
+      "standby preempt",
+      "hsrp preempt on",
+      "ip preempt standby",
+      "standby active force"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Si la préemption est désactivée, que se passe-t-il quand un routeur à priorité plus haute revient ?",
+    "choices": [
+      "Il ne reprend pas automatiquement le rôle actif",
+      "Il reprend toujours immédiatement la main",
+      "Il désactive le groupe HSRP",
+      "Il supprime l’adresse IP virtuelle"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple du document, quelle priorité a R1 ?",
+    "choices": [
+      "150",
+      "100",
+      "255",
+      "50"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple du document, quelle priorité a R2 ?",
+    "choices": [
+      "100",
+      "150",
+      "0",
+      "255"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi R1 est-il actif dans l’exemple HSRP ?",
+    "choices": [
+      "Parce qu’il a une priorité plus élevée et que la préemption est activée",
+      "Parce qu’il a la MAC la plus faible",
+      "Parce qu’il a été configuré en trunk",
+      "Parce qu’il utilise GLBP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il si R1 tombe dans l’exemple HSRP ?",
+    "choices": [
+      "R2 prend le relais",
+      "Le groupe HSRP s’arrête définitivement",
+      "Les clients doivent changer leur passerelle",
+      "Le VLAN natif change"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il quand R1 revient si la préemption est activée ?",
+    "choices": [
+      "R1 redevient routeur actif",
+      "R2 reste toujours actif",
+      "Les deux deviennent actifs",
+      "Le groupe HSRP est supprimé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type de paquets un routeur envoie-t-il au démarrage de HSRP pour déterminer son état ?",
+    "choices": [
+      "Des paquets Hello HSRP",
+      "Des paquets ARP gratuits",
+      "Des BPDUs",
+      "Des paquets DHCP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quelle fréquence les routeurs actifs et standby envoient-ils les paquets Hello HSRP par défaut ?",
+    "choices": [
+      "Toutes les 3 secondes",
+      "Toutes les 10 secondes",
+      "Toutes les 30 secondes",
+      "Toutes les 2 secondes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Après combien de temps sans Hello du routeur actif le standby prend-il la main ?",
+    "choices": [
+      "10 secondes",
+      "3 secondes",
+      "30 secondes",
+      "1 seconde"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie GLBP ?",
+    "choices": [
+      "Global Load Balancing Protocol",
+      "Gateway Link Backup Protocol",
+      "General Load Bridge Protocol",
+      "Global Link Balancing Process"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "GLBP est, lui aussi, un protocole FHRP :",
+    "choices": [
+      "Propriétaire Cisco",
+      "Normalisé IEEE",
+      "Spécifique uniquement à IPv6",
+      "Réservé au Wi-Fi"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel avantage GLBP apporte-t-il par rapport à HSRP ?",
+    "choices": [
+      "Le load balancing en plus de la redondance",
+      "Il supprime toute adresse MAC virtuelle",
+      "Il fonctionne sans adresse IP virtuelle",
+      "Il remplace EtherChannel"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment GLBP réalise-t-il la redondance et la répartition de charge ?",
+    "choices": [
+      "Avec une seule IP virtuelle mais plusieurs MAC virtuelles",
+      "Avec plusieurs IP virtuelles et une seule MAC",
+      "Avec une IP physique par client",
+      "Sans ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le rôle de l’AVG dans GLBP ?",
+    "choices": [
+      "Répondre aux requêtes ARP pour l’adresse IP virtuelle",
+      "Bloquer les ports redondants",
+      "Créer l’EtherChannel",
+      "Élire le root bridge"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie AVG dans GLBP ?",
+    "choices": [
+      "Active Virtual Gateway",
+      "Automatic Virtual Group",
+      "Active VLAN Gateway",
+      "Aggregated Virtual Gateway"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait l’AVG quand un client demande l’adresse MAC de la passerelle virtuelle ?",
+    "choices": [
+      "Il renvoie la MAC virtuelle d’un des routeurs du groupe selon l’algorithme d’équilibrage",
+      "Il renvoie toujours sa propre MAC physique",
+      "Il ignore la requête ARP",
+      "Il renvoie la MAC du routeur HSRP voisin"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel routeur devient AVG dans GLBP ?",
+    "choices": [
+      "Celui avec la priorité la plus grande, ou la plus grande IP à priorité égale",
+      "Celui avec la MAC la plus faible",
+      "Celui avec le plus de ports trunk",
+      "Celui avec le coût STP le plus bas"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie AVF dans GLBP ?",
+    "choices": [
+      "Active Virtual Forwarder",
+      "Automatic Virtual Forwarder",
+      "Active VLAN Forwarder",
+      "Aggregated Virtual Forwarder"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Combien d’adresses MAC virtuelles maximum sont définies par groupe GLBP selon le document ?",
+    "choices": [
+      "4",
+      "2",
+      "8",
+      "16"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que deviennent les autres routeurs du groupe GLBP au-delà des AVF actifs ?",
+    "choices": [
+      "Ils prennent des rôles de backup",
+      "Ils sont exclus du groupe",
+      "Ils deviennent automatiquement des root bridges",
+      "Ils désactivent leur interface"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Le routeur AVG peut-il aussi avoir le rôle d’AVF ?",
+    "choices": [
+      "Oui",
+      "Non",
+      "Seulement en HSRP",
+      "Seulement si STP est désactivé"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que se passe-t-il si un AVF tombe dans GLBP ?",
+    "choices": [
+      "Un routeur à l’état Listen reprend son rôle et sa MAC virtuelle",
+      "Le groupe GLBP s’arrête",
+      "L’IP virtuelle change automatiquement",
+      "Les clients doivent être reconfigurés"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel protocole est le plus adapté si on veut à la fois redondance de passerelle et équilibrage de charge ?",
+    "choices": [
+      "GLBP",
+      "HSRP",
+      "STP",
+      "PAgP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel protocole est le plus adapté si on veut simplement un routeur actif et un routeur en veille ?",
+    "choices": [
+      "HSRP",
+      "GLBP",
+      "LACP",
+      "RSTP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel protocole convient à un environnement multifournisseur pour l’agrégation de liens ?",
+    "choices": [
+      "LACP",
+      "PAgP",
+      "HSRP",
+      "GLBP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel protocole d’agrégation de liens est spécifique à Cisco ?",
+    "choices": [
+      "PAgP",
+      "LACP",
+      "GLBP",
+      "RSTP"
+    ],
+    "answer": 0
+  }
+]

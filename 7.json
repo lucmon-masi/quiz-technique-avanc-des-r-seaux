@@ -1,0 +1,832 @@
+[
+  {
+    "question": "Que signifie VPN ?",
+    "choices": [
+      "Virtual Private Network",
+      "Virtual Public Network",
+      "Verified Private Node",
+      "Variable Protected Network"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est l’objectif principal d’un VPN selon le document ?",
+    "choices": [
+      "Fournir les capacités d’un réseau privé sur une infrastructure partagée",
+      "Remplacer complètement Internet",
+      "Éviter tout routage IP",
+      "Créer uniquement des réseaux locaux"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que permettent de connecter les VPN ?",
+    "choices": [
+      "Des sites distants avec un niveau de confidentialité similaire à un réseau privé",
+      "Uniquement des postes d’un même LAN",
+      "Uniquement des datacenters publics",
+      "Seulement des routeurs de fournisseur"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle propriété de sécurité IPSec fournit la confidentialité des données ?",
+    "choices": [
+      "Le chiffrement",
+      "Le routage statique",
+      "Le NAT",
+      "Le spanning-tree"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle propriété de sécurité IPSec fournit l’authenticité ?",
+    "choices": [
+      "L’authentification de message",
+      "Le simple adressage IP",
+      "Le TTL",
+      "La commutation de labels"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle propriété de sécurité IPSec fournit l’intégrité des données ?",
+    "choices": [
+      "Un algorithme de hachage",
+      "Un VLAN dédié",
+      "Une route par défaut",
+      "Une ACL standard"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel mécanisme IPSec est mentionné pour l’anti-replay ?",
+    "choices": [
+      "Les numéros de séquence authentifiés",
+      "Le coût OSPF",
+      "Le MED",
+      "Le TTL de BGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans une topologie Hub-and-Spoke IPSec, combien y a-t-il de liens selon le document ?",
+    "choices": [
+      "n-1",
+      "n",
+      "n(n-1)/2",
+      "2n"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans une topologie full-mesh IPSec, combien de liens sont nécessaires ?",
+    "choices": [
+      "n(n-1)/2",
+      "n-1",
+      "2n-1",
+      "n+1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi l’ajout d’un nouveau site dans un VPN IPSec full mesh pose-t-il un problème de scalabilité ?",
+    "choices": [
+      "Parce qu’il faut modifier la configuration sur tous les sites existants",
+      "Parce qu’il faut changer tous les ASN",
+      "Parce qu’il faut remplacer tous les routeurs",
+      "Parce qu’IPSec ne supporte pas le routage"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le principal défaut des VPN IPSec mentionné dans le document ?",
+    "choices": [
+      "Le manque de scalabilité avec un grand nombre de sites",
+      "L’absence totale de sécurité",
+      "L’impossibilité d’utiliser des adresses privées",
+      "L’absence de connectivité WAN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi les BGP/MPLS Layer 3 VPNs sont-ils présentés comme une alternative ?",
+    "choices": [
+      "Aux VPN IPSec dans les topologies complexes",
+      "Aux VLANs de campus",
+      "Aux ACL étendues",
+      "Au routage statique local"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel problème les BGP/MPLS Layer 3 VPNs résolvent-ils par rapport aux IPSec VPNs full mesh ?",
+    "choices": [
+      "Le problème de scalabilité",
+      "Le problème d’adressage MAC",
+      "Le problème de segmentation VLAN",
+      "Le problème de MTU Ethernet"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel avantage apporte l’ajout d’un nouveau site dans un BGP/MPLS Layer 3 VPN ?",
+    "choices": [
+      "Une seule modification sur le routeur PE connecté au client",
+      "Une modification sur tous les sites existants",
+      "Une modification sur tous les routeurs P",
+      "Une reconfiguration complète de l’IGP client"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Avec quel équipement le routeur CE établit-il une relation dans un BGP/MPLS VPN ?",
+    "choices": [
+      "Avec le routeur PE du fournisseur",
+      "Avec tous les autres CE",
+      "Avec tous les routeurs P",
+      "Uniquement avec un firewall IPSec"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels protocoles le CE peut-il utiliser pour échanger les routes avec le PE ?",
+    "choices": [
+      "Un IGP ou eBGP",
+      "Uniquement OSPF",
+      "Uniquement EIGRP",
+      "Uniquement RIP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Le routeur CE est-il conscient du VPN dans une architecture BGP/MPLS Layer 3 VPN ?",
+    "choices": [
+      "Non, il n’a pas de conscience VPN",
+      "Oui, il maintient les VPNv4",
+      "Oui, il transporte les labels MPLS dans son IGP",
+      "Oui, il doit configurer les VRF du fournisseur"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Entre quels équipements le VPN est-il formé dans l’architecture décrite ?",
+    "choices": [
+      "Entre les routeurs PE exécutant MP-BGP",
+      "Entre tous les routeurs CE",
+      "Entre les routeurs P uniquement",
+      "Entre les switches du backbone"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel protocole est utilisé pour distribuer les préfixes clients dans le réseau du fournisseur ?",
+    "choices": [
+      "MP-BGP",
+      "STP",
+      "HSRP",
+      "ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel RFC est cité pour MP-BGP dans le document ?",
+    "choices": [
+      "RFC 4760",
+      "RFC 1918",
+      "RFC 4271",
+      "RFC 2460"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Sur quoi se base la commutation des données clientes dans le réseau MPLS du fournisseur ?",
+    "choices": [
+      "Sur des labels MPLS",
+      "Sur les adresses MAC de bout en bout",
+      "Sur les ports TCP",
+      "Sur des VLAN trunks"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que suit le trafic dans le réseau MPLS du fournisseur ?",
+    "choices": [
+      "Un Label Switched Path (LSP) prédéterminé",
+      "Un spanning-tree path",
+      "Un chemin aléatoire par paquet",
+      "Un tunnel GRE obligatoire"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment le document décrit-il un LSP ?",
+    "choices": [
+      "Comme un tunnel unidirectionnel entre une paire de routeurs PE",
+      "Comme un tunnel bidirectionnel entre tous les CE",
+      "Comme une liaison Ethernet point-à-point",
+      "Comme une VRF de transport"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle combinaison garantit que le trafic d’un VPN ne fuit pas dans un autre VPN ?",
+    "choices": [
+      "VRF, MPLS et MP-BGP",
+      "NAT, DHCP et ARP",
+      "HSRP, GLBP et STP",
+      "ACL standard et route statique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle plage d’adresses privées peut être réutilisée dans plusieurs sites VPN selon le document ?",
+    "choices": [
+      "RFC 1918",
+      "RFC 4760",
+      "RFC 2328",
+      "RFC 792"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel avantage supplémentaire MPLS apporte-t-il dans le backbone du fournisseur ?",
+    "choices": [
+      "Le traffic engineering (TE)",
+      "Le chiffrement natif de bout en bout",
+      "La suppression des labels",
+      "Le remplacement complet de BGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que permet le traffic engineering (TE) dans un réseau MPLS fournisseur ?",
+    "choices": [
+      "Déplacer le trafic client vers un chemin sous-utilisé ou le prioriser selon le service",
+      "Supprimer les VRF",
+      "Remplacer MP-BGP par RIP",
+      "Éviter l’usage de labels"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel choix de chemin TE peut-il privilégier ?",
+    "choices": [
+      "Un chemin non congestionné avec une latence plus élevée plutôt qu’un chemin congestionné avec une latence plus faible",
+      "Toujours le chemin avec le moins de sauts",
+      "Toujours le chemin avec le plus de sauts",
+      "Toujours le chemin OSPF de coût minimal sans exception"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi OSPF est-il présenté comme non-TE dans ce document ?",
+    "choices": [
+      "Parce qu’il choisit le plus court chemin selon les coûts des liens, sans logique TE avancée",
+      "Parce qu’il ne supporte pas IPv4",
+      "Parce qu’il ne calcule pas de métrique",
+      "Parce qu’il chiffre automatiquement les routes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel risque existe avec un routage classique basé sur OSPF dans le backbone fournisseur ?",
+    "choices": [
+      "Certains meilleurs chemins peuvent être surutilisés alors que d’autres restent sous-utilisés",
+      "Les VRF disparaissent automatiquement",
+      "Les labels VPN sont perdus sur les CE",
+      "Les adresses RFC 1918 deviennent publiques"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi changer les coûts OSPF n’est-il pas une solution idéale ?",
+    "choices": [
+      "Parce que cela peut affecter l’ensemble du réseau en même temps",
+      "Parce qu’OSPF ne permet jamais de modifier les coûts",
+      "Parce que les PE n’exécutent pas OSPF",
+      "Parce que MPLS interdit OSPF"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Où se situe le routeur CE dans l’architecture BGP/MPLS VPN ?",
+    "choices": [
+      "À la bordure du site client",
+      "Au cœur du réseau du fournisseur",
+      "Entre deux routeurs P",
+      "Dans la VRF du fournisseur uniquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À qui appartient typiquement le routeur CE ?",
+    "choices": [
+      "Au client",
+      "Au fournisseur MPLS",
+      "Au backbone Internet",
+      "Au constructeur du matériel"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le routeur CE vis-à-vis du PE ?",
+    "choices": [
+      "Il annonce ses routes au PE via un protocole de routage",
+      "Il distribue des labels LDP à tous les P",
+      "Il transporte les routes VPNv4 dans le cœur",
+      "Il crée les route-target des autres clients"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le PE avec une route reçue depuis un CE ?",
+    "choices": [
+      "Il l’installe dans une VRF avec un label MPLS VPN approprié",
+      "Il la convertit immédiatement en route connectée",
+      "Il la supprime si elle est privée",
+      "Il l’envoie directement sur Internet"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Où se situe le routeur PE ?",
+    "choices": [
+      "À la bordure du réseau du fournisseur",
+      "À l’intérieur du site client",
+      "Uniquement dans Internet",
+      "Dans la DMZ du client"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À combien de routeurs CE un PE peut-il se connecter ?",
+    "choices": [
+      "À un ou plusieurs CE",
+      "À aucun CE",
+      "À exactement un seul CE",
+      "Uniquement à des routeurs P"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qu’exécutent les PE pour séparer le routage par client/site ?",
+    "choices": [
+      "Des VRF (VPN Routing and Forwarding tables)",
+      "Des VLANs uniquement",
+      "Des ACL standard uniquement",
+      "Des NAT pools"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sont assignées les interfaces côté client sur le PE ?",
+    "choices": [
+      "À des VRF",
+      "À des LSP",
+      "À des route reflectors",
+      "À des communautés BGP standard"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel identifiant le PE attribue-t-il à chaque VRF pour rendre les préfixes uniques ?",
+    "choices": [
+      "Le Route Distinguisher (RD)",
+      "Le Router ID",
+      "Le MED",
+      "Le Weight"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Sous quelle forme le RD est-il donné dans le document ?",
+    "choices": [
+      "Sous la forme ASN:number, par exemple 64501:1",
+      "Sous la forme IP/masque",
+      "Sous la forme VLAN:port",
+      "Sous la forme MAC:VLAN"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que permet l’ajout du RD à la route cliente ?",
+    "choices": [
+      "Transformer les routes clients en adresses VPN-IPv4 (VPNv4) uniques",
+      "Supprimer les labels MPLS",
+      "Créer automatiquement des tunnels IPSec",
+      "Remplacer la VRF par une route statique"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle est la taille mentionnée pour une adresse VPN-IPv4 ?",
+    "choices": [
+      "12 octets",
+      "4 octets",
+      "8 octets",
+      "16 octets"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi les VPNv4 sont-elles nécessaires ?",
+    "choices": [
+      "Pour rendre uniques les préfixes clients malgré le recouvrement d’adresses privées",
+      "Pour remplacer IPv6",
+      "Pour éviter toute utilisation de BGP",
+      "Pour supprimer les CE"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel ASN fournisseur est utilisé dans l’exemple de configuration ?",
+    "choices": [
+      "64501",
+      "65000",
+      "64496",
+      "65535"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel mécanisme précise comment les routes sont importées et exportées depuis une VRF ?",
+    "choices": [
+      "Le route-target",
+      "Le route distinguisher",
+      "Le router ID",
+      "Le weight"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie la commande 'route-target both 64501:1' dans l’exemple ?",
+    "choices": [
+      "Import et export des routes de la VRF avec le RT 64501:1",
+      "Seulement export",
+      "Seulement import",
+      "Activation de l’IGP sur la VRF"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple, quel RD est configuré pour la VRF Customer1 ?",
+    "choices": [
+      "64501:1",
+      "64501:2",
+      "10.0.0.1/30",
+      "172.16.1.0/24"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans l’exemple, quel RD est configuré pour la VRF Customer2 ?",
+    "choices": [
+      "64501:2",
+      "64501:1",
+      "10.0.0.5/30",
+      "172.16.2.0/24"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi servent les adresses VPN-IPv4 selon la note du document ?",
+    "choices": [
+      "Uniquement dans le réseau du fournisseur",
+      "Uniquement sur les routeurs CE",
+      "Uniquement sur Internet",
+      "Uniquement dans OSPF du client"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Où se fait la traduction d’une route IP en route VPN-IPv4 ?",
+    "choices": [
+      "Sur le routeur PE uniquement",
+      "Sur le routeur CE",
+      "Sur chaque routeur P",
+      "Sur tous les routeurs du backbone"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Les routeurs PE doivent-ils connaître toutes les routes de tous les VPN ?",
+    "choices": [
+      "Non, seulement les routes des VPN ayant des sites attachés",
+      "Oui, tous les PE doivent connaître toutes les routes",
+      "Non, seuls les CE les connaissent",
+      "Oui, mais uniquement les routeurs P"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande assigne une interface du PE à une VRF ?",
+    "choices": [
+      "ip vrf forwarding Customer1",
+      "router bgp vrf Customer1",
+      "mpls vrf enable Customer1",
+      "ip route vrf Customer1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Avec quoi le PE marque-t-il les routes VPN-IPv4 avant de les annoncer ?",
+    "choices": [
+      "Avec une extended community",
+      "Avec une simple adresse MAC",
+      "Avec un VLAN natif",
+      "Avec un checksum IP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type d’address family BGP est utilisé dans l’exemple ?",
+    "choices": [
+      "vpnv4",
+      "ipv4 multicast",
+      "ipv6 unicast",
+      "l2vpn evpn"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi parle-t-on de Multiprotocol BGP ici ?",
+    "choices": [
+      "Parce qu’il supporte d’autres familles d’adresses qu’IPv4, comme VPN-IPv4",
+      "Parce qu’il transporte plusieurs VLANs",
+      "Parce qu’il remplace MPLS",
+      "Parce qu’il chiffre les routes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment les PE filtrent-ils les routes reçues via BGP ?",
+    "choices": [
+      "Sur la base de l’extended community VPN",
+      "Sur la base du TTL IP",
+      "Sur la base du coût OSPF",
+      "Sur la base de l’adresse MAC source"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel voisin BGP est configuré dans l’exemple MP-BGP ?",
+    "choices": [
+      "10.1.1.3 remote-as 64501",
+      "10.0.0.1 remote-as 64501",
+      "172.16.1.0 remote-as 64501",
+      "10.1.1.3 remote-as 65000"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle commande est utilisée pour sourcer la session BGP sur la loopback ?",
+    "choices": [
+      "neighbor 10.1.1.3 update-source loopback 0",
+      "neighbor 10.1.1.3 use-loopback",
+      "bgp source loopback 0",
+      "update-source bgp loopback 0"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel routeur est le Label Edge Router (LER) d’entrée dans l’exemple ?",
+    "choices": [
+      "Le PE ingress",
+      "Le CE client",
+      "Le routeur P",
+      "Tous les routeurs du backbone"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le routeur PE ingress sur le trafic client ?",
+    "choices": [
+      "Il pousse le label VPN dans l’en-tête MPLS",
+      "Il retire tous les labels",
+      "Il remplace le préfixe IP par un ASN",
+      "Il chiffre le trafic IPSec"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Le label VPN est-il le label intérieur ou extérieur dans la pile MPLS ?",
+    "choices": [
+      "Le label intérieur",
+      "Le label extérieur",
+      "Le seul label existant",
+      "Un label de couche 2"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que font les routeurs P avec le label VPN intérieur ?",
+    "choices": [
+      "Ils le laissent inchangé",
+      "Ils le remplacent à chaque saut",
+      "Ils le suppriment dès le premier saut",
+      "Ils l’annoncent en OSPF"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "À quoi sert le label VPN sur le PE distant ?",
+    "choices": [
+      "À identifier le bon next-hop et le bon CE de sortie",
+      "À choisir le meilleur coût OSPF",
+      "À remplacer le route-target",
+      "À créer la VRF automatiquement"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le PE distant lorsqu’il reçoit un paquet avec un label VPN ?",
+    "choices": [
+      "Il dépile le label VPN et transmet le trafic vers le bon CE",
+      "Il échange le label VPN contre un route-target",
+      "Il renvoie le paquet au CE d’origine",
+      "Il le convertit en paquet non IP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quels éléments sont distribués par MP-BGP entre les PE selon la note ?",
+    "choices": [
+      "Les routes VPN-IPv4, le label VPN intérieur et le route-target",
+      "Le label LDP uniquement",
+      "Les routes OSPF du client uniquement",
+      "Les adresses MAC des CE"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Par quel protocole est appris le label LSP extérieur ?",
+    "choices": [
+      "LDP",
+      "STP",
+      "HSRP",
+      "VRRP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que rajoute le PE en plus du label VPN intérieur ?",
+    "choices": [
+      "Le label LSP extérieur",
+      "Un second route-target",
+      "Une nouvelle adresse IP source",
+      "Un VLAN ID"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelle caractéristique a le label LSP extérieur ?",
+    "choices": [
+      "Il a une signification locale et est échangé (swapped) à chaque routeur P",
+      "Il est globalement identique dans tout le réseau",
+      "Il ne change jamais",
+      "Il est utilisé par le CE"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que fait le dernier routeur P, dit penultimate router ?",
+    "choices": [
+      "Il retire le label LSP extérieur et envoie le paquet au PE avec seulement le label VPN",
+      "Il retire le label VPN intérieur",
+      "Il ajoute un troisième label",
+      "Il envoie le paquet directement au CE"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment est défini un routeur P dans le document ?",
+    "choices": [
+      "Comme un Label Switching Router (LSR) non connecté aux CE",
+      "Comme un routeur client",
+      "Comme un route reflector VPNv4",
+      "Comme un LER de sortie obligatoire"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles routes possède un routeur P selon le document ?",
+    "choices": [
+      "Seulement des routes vers les autres P et PE, pas de routes VPNv4",
+      "Toutes les routes VPNv4 des clients",
+      "Uniquement les routes des CE",
+      "Seulement des routes statiques"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel label les routeurs P examinent-ils ?",
+    "choices": [
+      "Uniquement le label LSP extérieur, le plus haut dans la pile",
+      "Uniquement le label VPN intérieur",
+      "Les deux labels de la même manière",
+      "Aucun label, seulement l’entête IP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Que font les routeurs P avant de transférer le paquet ?",
+    "choices": [
+      "Ils remplacent le label extérieur par un nouveau label LSP",
+      "Ils retirent tous les labels",
+      "Ils changent le route-target",
+      "Ils modifient le RD"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Pourquoi le forwarding dans le cœur MPLS est-il plus rapide selon le document ?",
+    "choices": [
+      "Parce qu’il évite une recherche IP en longest prefix match sur chaque routeur P",
+      "Parce qu’il supprime totalement l’usage d’IP",
+      "Parce qu’il ne transporte plus de données clientes",
+      "Parce qu’il remplace tous les PE par des switches"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel protocole de routage interne est cité pour établir l’adjacence BGP et la connectivité dans le réseau du fournisseur ?",
+    "choices": [
+      "OSPF",
+      "RIP uniquement",
+      "STP",
+      "GLBP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qui configure généralement les BGP/MPLS VPNs dans les environnements entreprise ?",
+    "choices": [
+      "Le fournisseur de services",
+      "Chaque utilisateur final",
+      "Uniquement le client",
+      "Le constructeur du CE"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Les routeurs clients nécessitent-ils une configuration VPN spécifique dans cette architecture ?",
+    "choices": [
+      "Non",
+      "Oui, toujours",
+      "Oui, pour porter les VPNv4",
+      "Oui, pour exécuter LDP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quel type d’architecture réseau BGP/MPLS VPN facilite-t-il particulièrement ?",
+    "choices": [
+      "Une architecture fully meshed",
+      "Uniquement du point-to-point",
+      "Uniquement du hub-and-spoke",
+      "Uniquement des VLAN locaux"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Dans les BGP/MPLS VPNs, sur quoi repose principalement la confidentialité selon la conclusion ?",
+    "choices": [
+      "Sur la définition d’un chemin séparé dans le réseau du fournisseur plutôt que sur le chiffrement",
+      "Uniquement sur IPSec",
+      "Uniquement sur SSL/TLS",
+      "Uniquement sur le NAT"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment est assurée la séparation du routage entre clients ?",
+    "choices": [
+      "En assignant le routeur client à une VRF distincte sur les PE",
+      "En changeant le VLAN natif",
+      "En utilisant un seul ASN par client sur Internet",
+      "En supprimant MP-BGP"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Comment est assurée la séparation des adresses clientes ?",
+    "choices": [
+      "En créant des routes VPNv4 uniques",
+      "En interdisant les adresses privées",
+      "En remplaçant IPv4 par IPv6 uniquement",
+      "En appliquant du NAT sur chaque P"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quelles technologies intégrées permettent de maintenir la séparation du trafic de plusieurs réseaux clients dans un cœur partagé ?",
+    "choices": [
+      "MP-BGP et MPLS",
+      "RIP et NAT",
+      "STP et HSRP",
+      "ACL et DHCP"
+    ],
+    "answer": 0
+  }
+]
